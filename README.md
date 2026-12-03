@@ -255,7 +255,7 @@ For contributions, open an [issue](https://github.com/fireaideveloper/StateVeyra
 
 ## Links and licenses
 
-[GitHub](https://github.com/fireaideveloper/StateVeyra) · [Releases](https://github.com/fireaideveloper/StateVeyra/releases) · [Issues](https://github.com/fireaideveloper/StateVeyra/issues) · [SherlockBench on Kaggle](https://www.kaggle.com/datasets/fireaideveloper/sherlockbench-windows-workload-telemetry) · [SherlockBench on Hugging Face](https://huggingface.co/datasets/fireaideveloper/SherlockBench)
+[GitHub](https://github.com/fireaideveloper/StateVeyra) · [Releases](https://github.com/fireaideveloper/StateVeyra/releases) · [Issues](https://github.com/fireaideveloper/StateVeyra/issues) · [Windows Workload Telemetry on Kaggle](https://www.kaggle.com/datasets/fireaideveloper/sherlockbench-windows-workload-telemetry) · [Windows Workload Telemetry on Hugging Face](https://huggingface.co/datasets/fireaideveloper/SherlockBench)
 
 Third-party font notices are in [licenses](licenses). This source archive contains no root project `LICENSE`; font licenses apply to their respective fonts and do not establish a license for the entire project.
 
