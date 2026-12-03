@@ -11,7 +11,7 @@ from build_support.release_preflight import release_metadata, validate_release_i
 def source_tree(tmp_path):
     root = Path(__file__).resolve().parents[1]
     names = [
-        'VERSION', 'pyproject.toml', 'RELEASE_NOTES_v0.1.md',
+        'VERSION', 'pyproject.toml', 'RELEASE_NOTES_v0.1.1.md',
         'desktop/package.json', 'desktop/package-lock.json',
         'desktop/src-tauri/tauri.conf.json', 'desktop/src-tauri/Cargo.toml',
         'desktop/src-tauri/build.rs', 'desktop/src-tauri/src/main.rs',
@@ -30,12 +30,12 @@ def source_tree(tmp_path):
 
 
 def test_preflight_succeeds_without_compiled_outputs(source_tree):
-    assert validate_release_inputs(source_tree) == ('0.1', '0.1.0')
+    assert validate_release_inputs(source_tree) == ('0.1.1', '0.1.1')
     assert not (source_tree / 'desktop/src-tauri/target').exists()
 
 
 @pytest.mark.parametrize('name', [
-    'RELEASE_NOTES_v0.1.md', 'desktop/src-tauri/icons/icon.ico',
+    'RELEASE_NOTES_v0.1.1.md', 'desktop/src-tauri/icons/icon.ico',
     'desktop/src-tauri/installer-hooks.nsh', 'desktop/package-lock.json',
     'build_support/build_desktop_sidecar.py', 'sherlock/desktop_bridge.py',
 ])
@@ -60,7 +60,7 @@ def test_legacy_directory_is_rejected(source_tree):
 @pytest.mark.parametrize('name', ['pyproject.toml', 'desktop/src-tauri/Cargo.toml', 'desktop/package.json'])
 def test_cross_package_version_mismatch(source_tree, name):
     path = source_tree / name
-    path.write_text(path.read_text().replace('0.1', '0.2'), encoding='utf-8')
+    path.write_text(path.read_text().replace('0.1.1', '0.2.0'), encoding='utf-8')
     with pytest.raises(ValueError, match='disagree'):
         validate_release_inputs(source_tree)
 

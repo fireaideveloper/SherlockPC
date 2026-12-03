@@ -26,7 +26,7 @@ def build_tree(root: Path):
     (tauri / 'tauri.conf.json').write_text(json.dumps({'version': '0.1.0'}))
     (root / 'VERSION').write_text('0.1\n')
     (tauri / 'target/release/sherlockpc.exe').write_bytes(pe_image())
-    installer = nsis / 'SherlockPC_0.1.0_x64-setup.exe'
+    installer = nsis / 'StateVeyra_0.1.0_x64-setup.exe'
     installer.write_bytes(b'MZinstaller\x00\xff')
     (root / 'RELEASE_NOTES_v0.1.md').write_text('Release notes', encoding='utf-8')
     return installer
@@ -39,7 +39,7 @@ def test_package_special_path_and_replace(tmp_path):
     previous.mkdir()
     (previous / 'stale.exe').write_bytes(b'old')
     result = package_release(root)
-    name = 'SherlockPC-v0.1-Setup.exe'
+    name = 'StateVeyra-v0.1-Setup.exe'
     assert (result / name).read_bytes() == installer.read_bytes()
     assert (result / 'SHA256SUMS.txt').read_text() == f'{hashlib.sha256(installer.read_bytes()).hexdigest()}  {name}\n'
     assert {p.name for p in result.iterdir()} == {name, 'SHA256SUMS.txt', 'RELEASE_NOTES.md'}

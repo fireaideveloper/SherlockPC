@@ -82,7 +82,7 @@ def build(*, if_needed: bool = False) -> Path:
         str(ENTRYPOINT),
     ]
 
-    print("Building SherlockPC Python sidecar...")
+    print("Building StateVeyra Python sidecar...")
     subprocess.run(command, cwd=ROOT, check=True)
 
     extension = ".exe" if os.name == "nt" else ""
