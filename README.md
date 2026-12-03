@@ -1,6 +1,20 @@
 # SherlockPC
 
-![SherlockPC — Observe. Investigate. Understand.](docs/assets/readme-banner.svg)
+<p align="center">
+  <img src="docs/assets/readme-banner.svg" alt="SherlockPC — evidence-driven local Windows diagnostics" width="100%">
+</p>
+
+<p align="center">
+  <a href="https://github.com/fireaideveloper/SherlockPC/releases/tag/v0.1"><img src="https://img.shields.io/github/v/release/fireaideveloper/SherlockPC?label=Release&amp;style=flat-square&amp;color=38BDF8" alt="GitHub release"></a>
+  <a href="https://github.com/fireaideveloper/SherlockPC/actions/workflows/quality.yml"><img src="https://github.com/fireaideveloper/SherlockPC/actions/workflows/quality.yml/badge.svg?branch=main" alt="Source quality"></a>
+  <a href="https://github.com/fireaideveloper/SherlockPC/releases/download/v0.1/SherlockPC-v0.1-Setup.exe"><img src="https://img.shields.io/badge/Windows-x64-0078D4?style=flat-square&amp;logo=windows" alt="Windows x64 installer"></a>
+  <img src="https://img.shields.io/badge/Processing-Local-34D399?style=flat-square" alt="Local processing">
+  <img src="https://img.shields.io/badge/UI-12_languages-A78BFA?style=flat-square" alt="12 interface languages">
+  <a href="https://github.com/fireaideveloper/SherlockPC/stargazers"><img src="https://img.shields.io/github/stars/fireaideveloper/SherlockPC?style=flat-square&amp;label=Stars" alt="GitHub stars"></a>
+</p>
+
+<p align="center"><strong>Evidence-driven Windows diagnostics, with local system history and explainable findings.</strong></p>
+<p align="center"><a href="https://github.com/fireaideveloper/SherlockPC/releases/download/v0.1/SherlockPC-v0.1-Setup.exe"><strong>Download Windows installer</strong></a> · <a href="https://github.com/fireaideveloper/SherlockPC/releases/tag/v0.1">Release v0.1</a> · <a href="https://github.com/fireaideveloper/SherlockPC/releases/download/v0.1/SHA256SUMS.txt">SHA-256</a></p>
 
 **English** · [Русский](README.ru.md) · [Documentation](docs/README.md) · [Releases](https://github.com/fireaideveloper/SherlockPC/releases) · [Report an issue](https://github.com/fireaideveloper/SherlockPC/issues)
 
@@ -12,9 +26,9 @@ When a PC feels slow, a single utilization number rarely explains what changed. 
 Run a bounded investigation to compare the current state with saved history. Follow each finding back to its evidence, inspect the reasoning trace, and see the limits of the conclusion. The desktop uses deterministic checks and works without a cloud LLM.
 
 
-**v0.1 in preparation · Windows x64 · Local processing · 12 interface languages**
+**v0.1 available · Windows x64 · Local processing · 12 interface languages**
 
-Public version: [0.1](VERSION). npm, Cargo and Tauri use the technical version `0.1.0`. This page describes the implemented v0.1 desktop. The Windows installer will be built and validated before publication; broader design documents include future plans.
+Public version: [0.1](VERSION). npm, Cargo and Tauri use the technical version `0.1.0`. This page describes the implemented v0.1 desktop. The Windows installer is available in the published v0.1 release; broader design documents include future plans. Native behavior has not been independently retested in this documentation update.
 
 ## Contents
 
@@ -32,7 +46,7 @@ Public version: [0.1](VERSION). npm, Cargo and Tauri use the technical version `
 
 | I want to… | Open |
 |---|---|
-| Install and use SherlockPC | [Releases page — installer forthcoming](https://github.com/fireaideveloper/SherlockPC/releases), then [Using the app](#using-the-app) |
+| Install and use SherlockPC | [Download installer](https://github.com/fireaideveloper/SherlockPC/releases/download/v0.1/SherlockPC-v0.1-Setup.exe), then [Using the app](#using-the-app) |
 | Read in Russian | [Русский README](README.ru.md) |
 | See the v0.1 changes | [Release notes](RELEASE_NOTES_v0.1.md) |
 | Run or build the desktop app | [Desktop guide](docs/desktop.md) |
@@ -40,11 +54,11 @@ Public version: [0.1](VERSION). npm, Cargo and Tauri use the technical version `
 | Understand the long-term design | [Architecture](docs/architecture.md) and [Threat model](docs/threat-model.md) — design documents |
 | Explore Python tools | [CLI guide](docs/cli.md) |
 
-**The v0.1 installer is planned for the first public release.** Once published on the [Releases page](https://github.com/fireaideveloper/SherlockPC/releases), download `SherlockPC-v0.1-Setup.exe`, install it and open SherlockPC. The installer bundles its Python backend; users do not need Python, Node.js or Rust. WebView2 Runtime is required. The source ZIP is for development and does not contain the installer.
+**The v0.1 Windows installer is available.** Download [SherlockPC-v0.1-Setup.exe](https://github.com/fireaideveloper/SherlockPC/releases/download/v0.1/SherlockPC-v0.1-Setup.exe) from the [release page](https://github.com/fireaideveloper/SherlockPC/releases/tag/v0.1), verify the checksum and run the installer. The installer bundles its Python backend; users do not need Python, Node.js or Rust. WebView2 Runtime is required. The source ZIP is for development and does not contain the installer.
 
 To try the source now, use [Development](#development). This documentation update does not certify native installer, tray or autostart behavior.
 
-If the release includes `SHA256SUMS.txt`, compare its hash with this PowerShell output from your download folder:
+Compare the installer hash with the published [SHA256SUMS.txt](https://github.com/fireaideveloper/SherlockPC/releases/download/v0.1/SHA256SUMS.txt) using this PowerShell command from your download folder:
 
 ```powershell
 Get-FileHash .\SherlockPC-v0.1-Setup.exe -Algorithm SHA256
@@ -231,9 +245,9 @@ When [reporting an issue](https://github.com/fireaideveloper/SherlockPC/issues),
 
 ## Release and contributing
 
-The public version is **0.1**; npm, Cargo and Tauri use **0.1.0**. Read the [release notes](RELEASE_NOTES_v0.1.md), follow the [Windows build guide](docs/desktop.md), and check the [Releases page](https://github.com/fireaideveloper/SherlockPC/releases) for publication. Release/tag availability could not be independently verified during this update; this page does not claim a downloadable installer already exists.
+The public version is **0.1**; npm, Cargo and Tauri use **0.1.0**. Read the [release notes](RELEASE_NOTES_v0.1.md), follow the [Windows build guide](docs/desktop.md), and check the [Releases page](https://github.com/fireaideveloper/SherlockPC/releases) for publication. The [v0.1 release](https://github.com/fireaideveloper/SherlockPC/releases/tag/v0.1) includes a Windows x64 installer and SHA-256 checksum file.
 
-Before publishing, build the installer on Windows x64 and verify installation, offline launch, tray hide/show, continued collection, exit, startup preferences, history clearing and all twelve languages. [Windows CI](.github/workflows/windows-candidate.yml) defines a manually triggered build; a workflow link is not a passing status badge.
+Before publishing a new release, build the installer on Windows x64 and verify installation, offline launch, tray hide/show, continued collection, exit, startup preferences, history clearing and all twelve languages. [Windows CI](.github/workflows/windows-candidate.yml) defines a manually triggered build; the Source quality badge reflects automated Python and desktop UI checks, not native installer certification.
 
 For contributions, open an [issue](https://github.com/fireaideveloper/SherlockPC/issues) to explain a bug or proposed improvement. Fork the repository, create a focused branch, run the relevant [source checks](#source-checks), and open a pull request with reproduction steps or before/after behavior. Keep code and documentation claims aligned, and remove personal history from attachments.
 

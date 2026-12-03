@@ -1,6 +1,20 @@
 # SherlockPC
 
-![SherlockPC — наблюдать, проверять, понимать](docs/assets/readme-banner.svg)
+<p align="center">
+  <img src="docs/assets/readme-banner.svg" alt="SherlockPC — локальная диагностика Windows" width="100%">
+</p>
+
+<p align="center">
+  <a href="https://github.com/fireaideveloper/SherlockPC/releases/tag/v0.1"><img src="https://img.shields.io/github/v/release/fireaideveloper/SherlockPC?label=Release&amp;style=flat-square&amp;color=38BDF8" alt="GitHub release"></a>
+  <a href="https://github.com/fireaideveloper/SherlockPC/actions/workflows/quality.yml"><img src="https://github.com/fireaideveloper/SherlockPC/actions/workflows/quality.yml/badge.svg?branch=main" alt="Source quality"></a>
+  <a href="https://github.com/fireaideveloper/SherlockPC/releases/download/v0.1/SherlockPC-v0.1-Setup.exe"><img src="https://img.shields.io/badge/Windows-x64-0078D4?style=flat-square&amp;logo=windows" alt="Windows x64 installer"></a>
+  <img src="https://img.shields.io/badge/Processing-Local-34D399?style=flat-square" alt="Local processing">
+  <img src="https://img.shields.io/badge/UI-12_languages-A78BFA?style=flat-square" alt="12 interface languages">
+  <a href="https://github.com/fireaideveloper/SherlockPC/stargazers"><img src="https://img.shields.io/github/stars/fireaideveloper/SherlockPC?style=flat-square&amp;label=Stars" alt="GitHub stars"></a>
+</p>
+
+<p align="center"><strong>Диагностика Windows с локальной историей и проверяемыми выводами.</strong></p>
+<p align="center"><a href="https://github.com/fireaideveloper/SherlockPC/releases/download/v0.1/SherlockPC-v0.1-Setup.exe"><strong>Скачать установщик Windows</strong></a> · <a href="https://github.com/fireaideveloper/SherlockPC/releases/tag/v0.1">Релиз v0.1</a> · <a href="https://github.com/fireaideveloper/SherlockPC/releases/download/v0.1/SHA256SUMS.txt">SHA-256</a></p>
 
 [English](README.md) · **Русский** · [Документация](docs/README.md) · [Релизы](https://github.com/fireaideveloper/SherlockPC/releases) · [Сообщить об ошибке](https://github.com/fireaideveloper/SherlockPC/issues)
 
@@ -10,9 +24,9 @@
 
 Запустите ограниченную проверку текущего состояния относительно прошлых замеров. Проследите вывод до подтверждающих данных, изучите ход проверки и границы заключения. Desktop использует детерминированные правила и работает без облачной LLM.
 
-**v0.1 готовится к выпуску · Windows x64 · Локальная обработка · 12 языков интерфейса**
+**v0.1 доступна · Windows x64 · Локальная обработка · 12 языков интерфейса**
 
-Публичная версия — [0.1](VERSION); техническая версия npm, Cargo и Tauri — `0.1.0`. Эта инструкция описывает реализованный desktop v0.1. Перед публикацией установщик будет собран и проверен на Windows; архитектурные документы также содержат будущие планы.
+Публичная версия — [0.1](VERSION); техническая версия npm, Cargo и Tauri — `0.1.0`. Эта инструкция описывает реализованный desktop v0.1. Установщик Windows доступен в опубликованном релизе v0.1; архитектурные документы также содержат будущие планы. Нативное поведение в рамках этого обновления документации повторно не проверялось.
 
 ## Содержание
 
@@ -30,7 +44,7 @@
 
 | Задача | Куда перейти |
 |---|---|
-| Установить приложение | [Страница релизов — установщик ожидается](https://github.com/fireaideveloper/SherlockPC/releases), затем [инструкция](#как-пользоваться) |
+| Установить приложение | [Скачать установщик](https://github.com/fireaideveloper/SherlockPC/releases/download/v0.1/SherlockPC-v0.1-Setup.exe), затем [инструкция](#как-пользоваться) |
 | Читать на английском | [English README](README.md) |
 | Узнать изменения v0.1 | [Заметки к релизу](RELEASE_NOTES_v0.1.md) |
 | Запустить или собрать исходники | [Desktop guide](docs/desktop.md) |
@@ -38,11 +52,11 @@
 | Изучить дальнейшую архитектуру | [Архитектура](docs/architecture.md) и [модель угроз](docs/threat-model.md) — проектные документы |
 | Использовать Python-инструменты | [CLI guide](docs/cli.md) |
 
-**Установщик v0.1 планируется для первого публичного релиза.** После публикации на [странице релизов](https://github.com/fireaideveloper/SherlockPC/releases) скачайте `SherlockPC-v0.1-Setup.exe`, установите и откройте приложение. Backend входит в установщик; пользователю не нужны Python, Node.js и Rust. Требуется WebView2 Runtime. ZIP с исходниками предназначен для разработки и не содержит установщика.
+**Установщик Windows v0.1 доступен.** Скачайте [SherlockPC-v0.1-Setup.exe](https://github.com/fireaideveloper/SherlockPC/releases/download/v0.1/SherlockPC-v0.1-Setup.exe) со [страницы релиза](https://github.com/fireaideveloper/SherlockPC/releases/tag/v0.1), проверьте контрольную сумму и запустите установщик. Backend входит в установщик; пользователю не нужны Python, Node.js и Rust. Требуется WebView2 Runtime. ZIP с исходниками предназначен для разработки и не содержит установщика.
 
 Для запуска исходников сейчас перейдите к [разработке](#разработка). Это обновление документации не подтверждает нативную проверку установщика, трея или автозапуска.
 
-Если в релизе есть `SHA256SUMS.txt`, сравните его значение с результатом PowerShell из папки загрузок:
+Сравните контрольную сумму установщика с опубликованным файлом [SHA256SUMS.txt](https://github.com/fireaideveloper/SherlockPC/releases/download/v0.1/SHA256SUMS.txt) с помощью PowerShell из папки загрузок:
 
 ```powershell
 Get-FileHash .\SherlockPC-v0.1-Setup.exe -Algorithm SHA256
@@ -229,9 +243,9 @@ npm run test:ui
 
 ## Релиз и участие
 
-Публичная версия — **0.1**, версия npm, Cargo и Tauri — **0.1.0**. См. [заметки к релизу](RELEASE_NOTES_v0.1.md), [инструкцию сборки Windows](docs/desktop.md) и [страницу релизов](https://github.com/fireaideveloper/SherlockPC/releases). Независимо проверить наличие релиза и тегов во время обновления не удалось; эта страница не утверждает, что установщик уже опубликован.
+Публичная версия — **0.1**, версия npm, Cargo и Tauri — **0.1.0**. См. [заметки к релизу](RELEASE_NOTES_v0.1.md), [инструкцию сборки Windows](docs/desktop.md) и [страницу релизов](https://github.com/fireaideveloper/SherlockPC/releases). [Релиз v0.1](https://github.com/fireaideveloper/SherlockPC/releases/tag/v0.1) содержит установщик Windows x64 и файл SHA-256.
 
-Перед публикацией соберите установщик на Windows x64 и проверьте установку, запуск офлайн, скрытие и показ окна, сбор в трее, выход, настройки автозапуска, очистку истории и все двенадцать языков. [Windows CI](.github/workflows/windows-candidate.yml) описывает сборку с ручным запуском; ссылка на workflow не является подтверждением успешной проверки.
+Перед публикацией новой версии соберите установщик на Windows x64 и проверьте установку, запуск офлайн, скрытие и показ окна, сбор в трее, выход, настройки автозапуска, очистку истории и все двенадцать языков. [Windows CI](.github/workflows/windows-candidate.yml) описывает сборку с ручным запуском; бейдж Source quality показывает результат автоматических проверок Python и desktop UI, а не сертификацию установщика.
 
 Для участия откройте [issue](https://github.com/fireaideveloper/SherlockPC/issues) с описанием ошибки или улучшения. Сделайте fork, создайте отдельную ветку, выполните подходящие [проверки исходников](#проверки-исходников) и откройте pull request с шагами воспроизведения или сравнением поведения до и после. Согласуйте документацию с кодом и уберите личную историю из вложений.
 
