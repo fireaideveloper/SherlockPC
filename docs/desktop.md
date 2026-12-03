@@ -1,10 +1,10 @@
-# StateVeyra desktop — v0.1
+# StateVeyra desktop — v0.1.1
 
 > The released v0.1 installer and existing data directory retain the SherlockPC name for compatibility.
 
 [English README](../README.md) · [Русский README](../README.ru.md) · [Documentation](README.md) · [File index](files.md) · [CLI guide](cli.md)
 
-The implemented v0.1 Windows desktop uses React, Tauri 2 and a bundled Python backend. Once the installer is published, end users install the NSIS package; they do not need a Python, Node.js or Rust installation.
+The implemented Windows desktop uses React, Tauri 2 and a bundled Python backend. The published legacy v0.1 and future validated v0.1.1 installers use NSIS; end users install the package; they do not need a Python, Node.js or Rust installation.
 
 ## Runtime and background collection
 
@@ -81,12 +81,12 @@ The [release builder](../BUILD_DESKTOP_WINDOWS.cmd) validates source files and t
 |---|---|
 | Native application | `desktop/src-tauri/target/release/sherlockpc.exe` |
 | Backend before bundling | `desktop/src-tauri/binaries/sherlock-backend-x86_64-pc-windows-msvc.exe` |
-| NSIS build output | `desktop/src-tauri/target/release/bundle/nsis/SherlockPC_0.1.0_x64-setup.exe` |
-| User installer | `release/SherlockPC-v0.1-Setup.exe` |
+| NSIS build output | `desktop/src-tauri/target/release/bundle/nsis/StateVeyra_0.1.1_x64-setup.exe` |
+| User installer | `release/StateVeyra-v0.1.1-Setup.exe` |
 | Installer checksum | `release/SHA256SUMS.txt` |
 | Published notes copy | `release/RELEASE_NOTES.md` |
 
-[RELEASE_NOTES_v0.1.md](../RELEASE_NOTES_v0.1.md) is the source for the packaged notes. [VERSION](../VERSION) is the public version; npm/Cargo/Tauri use `0.1.0`. Outputs appear only after a successful Windows build; the source archive does not contain them.
+[RELEASE_NOTES_v0.1.1.md](../RELEASE_NOTES_v0.1.1.md) is the source for the packaged notes. [VERSION](../VERSION) is the public version; npm/Cargo/Tauri use `0.1.1`. Outputs appear only after a successful Windows build; the source archive does not contain them.
 
 Distribute the installer so that the native application and backend arrive together. [PACKAGE_DESKTOP_WINDOWS.cmd](../PACKAGE_DESKTOP_WINDOWS.cmd) packages existing build outputs; it does not replace a full build. [BUILD_WINDOWS.cmd](../BUILD_WINDOWS.cmd) and [BUILD_WINDOWS.ps1](../BUILD_WINDOWS.ps1) concern the separate collector build.
 
@@ -104,7 +104,7 @@ On Windows, check installation and launch, tray hide/show, continued sampling wh
 | Native linking failure | C++ Build Tools and Windows SDK |
 | Missing backend | Build from the full tree and rerun the sidecar builder |
 | No WebView | WebView2 Runtime on the target machine |
-| Packager reports missing release notes | Keep `RELEASE_NOTES_v0.1.md` in the repository root |
+| Packager reports missing release notes | Keep `RELEASE_NOTES_v0.1.1.md` in the repository root |
 | Installer cannot be replaced | Close any running installer before rebuilding |
 
 [Documentation](README.md) · [File index](files.md) · [English README](../README.md) · [Русский README](../README.ru.md)

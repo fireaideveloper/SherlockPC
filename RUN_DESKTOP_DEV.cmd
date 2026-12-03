@@ -1,18 +1,18 @@
 @echo off
 setlocal EnableExtensions
 cd /d "%~dp0"
-title SherlockPC v0.1 - Development
+title StateVeyra v0.1.1 - Development
 
 cls
 echo ============================================================
-echo   SherlockPC v0.1 - Desktop Development Launcher
+echo   StateVeyra v0.1.1 - Desktop Development Launcher
 echo ============================================================
 echo.
 
 echo [1/7] Checking project files...
 if not exist "desktop\package.json" (echo ERROR: desktop\package.json was not found. & goto :fail)
 if not exist "pyproject.toml" (echo ERROR: pyproject.toml was not found. & goto :fail)
-if not exist "desktop\src-tauri\icons\icon.ico" (echo ERROR: SherlockPC icon is missing. & goto :fail)
+if not exist "desktop\src-tauri\icons\icon.ico" (echo ERROR: StateVeyra icon is missing. & goto :fail)
 if exist "desktop\src-tauri\binares" (echo ERROR: remove legacy typo folder desktop\src-tauri\binares. & goto :fail)
 echo OK
 
@@ -56,7 +56,7 @@ if exist "package-lock.json" (call npm ci) else (call npm install)
 if errorlevel 1 (popd & goto :fail)
 
 echo.
-echo [7/7] Starting SherlockPC...
+echo [7/7] Starting StateVeyra...
 echo Keep this terminal open while development mode is running.
 echo.
 call npm run tauri dev
@@ -65,13 +65,13 @@ popd
 if not "%EXIT_CODE%"=="0" (echo ERROR: Tauri exited with code %EXIT_CODE%. & goto :fail)
 
 echo.
-echo SherlockPC closed normally.
+echo StateVeyra closed normally.
 goto :success
 
 :fail
 echo.
 echo ============================================================
-echo   SHERLOCKPC DID NOT START
+echo   STATEVEYRA DID NOT START
 echo ============================================================
 echo Read the ERROR message above. This window will stay open.
 echo.

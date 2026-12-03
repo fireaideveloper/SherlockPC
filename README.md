@@ -28,9 +28,9 @@ When a PC feels slow, a single utilization number rarely explains what changed. 
 Run a bounded investigation to compare the current state with saved history. Follow each finding back to its evidence, inspect the reasoning trace, and see the limits of the conclusion. The desktop uses deterministic checks and works without a cloud LLM.
 
 
-**v0.1 available · Windows x64 · Local processing · 12 interface languages**
+**v0.1.1 source · legacy v0.1 installer · Windows x64 · Local processing · 12 interface languages**
 
-Public version: [0.1](VERSION). npm, Cargo and Tauri use the technical version `0.1.0`. This page describes the implemented v0.1 desktop. The Windows installer is available in the published v0.1 release; broader design documents include future plans. Native behavior has not been independently retested in this documentation update.
+Source version: [0.1.1](VERSION). Python, npm, Cargo and Tauri use 0.1.1. This page describes the current source; the existing v0.1 binary is the legacy SherlockPC release. The Windows installer is available in the published v0.1 release; broader design documents include future plans. Native behavior has not been independently retested in this documentation update.
 
 ## Contents
 
@@ -50,7 +50,7 @@ Public version: [0.1](VERSION). npm, Cargo and Tauri use the technical version `
 |---|---|
 | Install and use StateVeyra | [Download installer](https://github.com/fireaideveloper/StateVeyra/releases/download/v0.1/SherlockPC-v0.1-Setup.exe), then [Using the app](#using-the-app) |
 | Read in Russian | [Русский README](README.ru.md) |
-| See the v0.1 changes | [Release notes](RELEASE_NOTES_v0.1.md) |
+| See the v0.1.1 changes | [Release notes](RELEASE_NOTES_v0.1.1.md) |
 | Run or build the desktop app | [Desktop guide](docs/desktop.md) |
 | Find a source file | [Project map](#project-map) or [complete file index](docs/files.md) |
 | Understand the long-term design | [Architecture](docs/architecture.md) and [Threat model](docs/threat-model.md) — design documents |
@@ -188,7 +188,7 @@ Build the backend, validate source checks, build Tauri/NSIS and package release 
 BUILD_DESKTOP_WINDOWS.cmd
 ```
 
-After a successful build, `release/` contains `SherlockPC-v0.1-Setup.exe`, `SHA256SUMS.txt` and `RELEASE_NOTES.md`. The standalone native executable is `desktop/src-tauri/target/release/sherlockpc.exe`; distribute the installer so users receive the bundled backend. [Full build guide](docs/desktop.md).
+After a successful v0.1.1 build, `release/` contains `StateVeyra-v0.1.1-Setup.exe`, `SHA256SUMS.txt` and `RELEASE_NOTES.md`. The standalone native executable is `desktop/src-tauri/target/release/sherlockpc.exe`; distribute the installer so users receive the bundled backend. [Full build guide](docs/desktop.md).
 
 ### Source checks
 
@@ -247,9 +247,9 @@ When [reporting an issue](https://github.com/fireaideveloper/StateVeyra/issues),
 
 ## Release and contributing
 
-The public version is **0.1**; npm, Cargo and Tauri use **0.1.0**. Read the [release notes](RELEASE_NOTES_v0.1.md), follow the [Windows build guide](docs/desktop.md), and check the [Releases page](https://github.com/fireaideveloper/StateVeyra/releases) for publication. The [v0.1 release](https://github.com/fireaideveloper/StateVeyra/releases/tag/v0.1) includes a Windows x64 installer and SHA-256 checksum file.
+The source version is **0.1.1**; the published legacy binary remains **0.1**. Read the [release notes](RELEASE_NOTES_v0.1.md), follow the [Windows build guide](docs/desktop.md), and check the [Releases page](https://github.com/fireaideveloper/StateVeyra/releases) for publication. The [v0.1 release](https://github.com/fireaideveloper/StateVeyra/releases/tag/v0.1) includes a Windows x64 installer and SHA-256 checksum file.
 
-Before publishing a new release, build the installer on Windows x64 and verify installation, offline launch, tray hide/show, continued collection, exit, startup preferences, history clearing and all twelve languages. [Windows CI](.github/workflows/windows-candidate.yml) defines a manually triggered build; the Source quality badge reflects automated Python and desktop UI checks, not native installer certification.
+Read the [migration and release gate](RELEASE_NOTES_v0.1.1.md) before installing or distributing a new build. Before publishing a new release, build the installer on Windows x64 and verify installation, offline launch, tray hide/show, continued collection, exit, startup preferences, history clearing and all twelve languages. [Windows CI](.github/workflows/windows-candidate.yml) defines a manually triggered build; the Source quality badge reflects automated Python and desktop UI checks, not native installer certification.
 
 For contributions, open an [issue](https://github.com/fireaideveloper/StateVeyra/issues) to explain a bug or proposed improvement. Fork the repository, create a focused branch, run the relevant [source checks](#source-checks), and open a pull request with reproduction steps or before/after behavior. Keep code and documentation claims aligned, and remove personal history from attachments.
 
