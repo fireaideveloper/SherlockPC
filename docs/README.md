@@ -2,15 +2,15 @@
 
 [English README](../README.md) · [Русский README](../README.ru.md) · **Documentation** · [All files](files.md)
 
-The implemented desktop targets **v0.1.1 source for Windows x64**, with the legacy v0.1 installer already published. Start with the README for installation and daily use; use the guides below to explore source code and development.
+The implemented desktop targets [**v0.1.1 for Windows x64**](https://github.com/fireaideveloper/StateVeyra/releases/tag/v0.1.1), with the StateVeyra installer published. Start with the README for installation and daily use; use the guides below to explore source code and development.
 
 ## Guides
 
 | Document | Purpose | Scope |
 |---|---|---|
-| [English README](../README.md) | Install, use, troubleshoot and navigate | Current source / legacy installer available |
-| [Русский README](../README.ru.md) | Russian installation and usage guide | Current source / legacy installer available |
-| [Release notes](../RELEASE_NOTES_v0.1.1.md) | Changes and release boundaries | Current source / legacy installer available |
+| [English README](../README.md) | Install, use, troubleshoot and navigate | Released v0.1.1 |
+| [Русский README](../README.ru.md) | Russian installation and usage guide | Released v0.1.1 |
+| [Release notes](../RELEASE_NOTES_v0.1.1.md) | Changes and release boundaries | Released v0.1.1 |
 | [Desktop guide](desktop.md) | Sidecar, background worker, development and packaging | Current implementation |
 | [CLI guide](cli.md) | Python commands and database locations | Developer utilities |
 | [Complete file index](files.md) | Click through every project file | Source navigation |
@@ -31,7 +31,7 @@ All new artwork is original. Illustrations use synthetic values and are not scre
 
 ## Broader design concepts
 
-These older assets are retained for the design documents. They may show future features and **are not screenshots or evidence of functionality in v0.1**.
+These older assets are retained for the design documents. They may show future features and **are not screenshots or evidence of functionality in v0.1.1**.
 
 | Asset | Open |
 |---|---|

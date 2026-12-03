@@ -1,22 +1,22 @@
 # StateVeyra
 
-> Formerly SherlockPC. The published v0.1 installer retains the former name. The new StateVeyra installer is not yet available; source branding and release artifacts are versioned separately.
+> Formerly SherlockPC. **StateVeyra v0.1.1 is now available for Windows x64.** The [original SherlockPC v0.1 release](https://github.com/fireaideveloper/StateVeyra/releases/tag/v0.1) remains available for historical reference.
 
 <p align="center">
   <img src="docs/assets/readme-banner.svg" alt="StateVeyra — evidence-driven local Windows diagnostics" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://github.com/fireaideveloper/StateVeyra/releases/tag/v0.1"><img src="https://img.shields.io/github/v/release/fireaideveloper/StateVeyra?label=Release&amp;style=flat-square&amp;color=38BDF8" alt="GitHub release"></a>
+  <a href="https://github.com/fireaideveloper/StateVeyra/releases/tag/v0.1.1"><img src="https://img.shields.io/github/v/release/fireaideveloper/StateVeyra?label=Release&amp;style=flat-square&amp;color=38BDF8" alt="GitHub release"></a>
   <a href="https://github.com/fireaideveloper/StateVeyra/actions/workflows/quality.yml"><img src="https://github.com/fireaideveloper/StateVeyra/actions/workflows/quality.yml/badge.svg?branch=main" alt="Source quality"></a>
-  <a href="https://github.com/fireaideveloper/StateVeyra/releases/download/v0.1/SherlockPC-v0.1-Setup.exe"><img src="https://img.shields.io/badge/Windows-x64-0078D4?style=flat-square&amp;logo=windows" alt="Windows x64 installer"></a>
+  <a href="https://github.com/fireaideveloper/StateVeyra/releases/download/v0.1.1/StateVeyra-v0.1.1-Setup.exe"><img src="https://img.shields.io/badge/Windows-x64-0078D4?style=flat-square&amp;logo=windows" alt="Windows x64 installer"></a>
   <img src="https://img.shields.io/badge/Processing-Local-34D399?style=flat-square" alt="Local processing">
   <img src="https://img.shields.io/badge/UI-12_languages-A78BFA?style=flat-square" alt="12 interface languages">
   <a href="https://github.com/fireaideveloper/StateVeyra/stargazers"><img src="https://img.shields.io/github/stars/fireaideveloper/StateVeyra?style=flat-square&amp;label=Stars" alt="GitHub stars"></a>
 </p>
 
 <p align="center"><strong>Evidence-driven Windows diagnostics, with local system history and explainable findings.</strong></p>
-<p align="center"><a href="https://github.com/fireaideveloper/StateVeyra/releases/download/v0.1/SherlockPC-v0.1-Setup.exe"><strong>Download legacy v0.1 installer</strong></a> · <a href="https://github.com/fireaideveloper/StateVeyra/releases/tag/v0.1">Release v0.1</a> · <a href="https://github.com/fireaideveloper/StateVeyra/releases/download/v0.1/SHA256SUMS.txt">SHA-256</a></p>
+<p align="center"><a href="https://github.com/fireaideveloper/StateVeyra/releases/download/v0.1.1/StateVeyra-v0.1.1-Setup.exe"><strong>Download Windows installer</strong></a> · <a href="https://github.com/fireaideveloper/StateVeyra/releases/tag/v0.1.1">Release v0.1.1</a> · <a href="https://github.com/fireaideveloper/StateVeyra/releases/download/v0.1.1/SHA256SUMS.txt">SHA-256</a></p>
 
 **English** · [Русский](README.ru.md) · [Documentation](docs/README.md) · [Releases](https://github.com/fireaideveloper/StateVeyra/releases) · [Report an issue](https://github.com/fireaideveloper/StateVeyra/issues)
 
@@ -28,9 +28,9 @@ When a PC feels slow, a single utilization number rarely explains what changed. 
 Run a bounded investigation to compare the current state with saved history. Follow each finding back to its evidence, inspect the reasoning trace, and see the limits of the conclusion. The desktop uses deterministic checks and works without a cloud LLM.
 
 
-**v0.1.1 source · legacy v0.1 installer · Windows x64 · Local processing · 12 interface languages**
+**v0.1.1 available · Windows x64 · Local processing · 12 interface languages**
 
-Source version: [0.1.1](VERSION). Python, npm, Cargo and Tauri use 0.1.1. This page describes the current source; the existing v0.1 binary is the legacy SherlockPC release. The Windows installer is available in the published v0.1 release; broader design documents include future plans. Native behavior has not been independently retested in this documentation update.
+Version: [0.1.1](VERSION). Python, npm, Cargo and Tauri use 0.1.1. The Windows installer is published; broader design documents include future plans. Automated builds and source tests have passed, and the maintainer reports a successful installer check. In-place upgrades have not been independently verified.
 
 ## Contents
 
@@ -48,7 +48,7 @@ Source version: [0.1.1](VERSION). Python, npm, Cargo and Tauri use 0.1.1. This p
 
 | I want to… | Open |
 |---|---|
-| Install and use StateVeyra | [Download installer](https://github.com/fireaideveloper/StateVeyra/releases/download/v0.1/SherlockPC-v0.1-Setup.exe), then [Using the app](#using-the-app) |
+| Install and use StateVeyra | [Download installer](https://github.com/fireaideveloper/StateVeyra/releases/download/v0.1.1/StateVeyra-v0.1.1-Setup.exe), then [Using the app](#using-the-app) |
 | Read in Russian | [Русский README](README.ru.md) |
 | See the v0.1.1 changes | [Release notes](RELEASE_NOTES_v0.1.1.md) |
 | Run or build the desktop app | [Desktop guide](docs/desktop.md) |
@@ -56,21 +56,21 @@ Source version: [0.1.1](VERSION). Python, npm, Cargo and Tauri use 0.1.1. This p
 | Understand the long-term design | [Architecture](docs/architecture.md) and [Threat model](docs/threat-model.md) — design documents |
 | Explore Python tools | [CLI guide](docs/cli.md) |
 
-**The v0.1 Windows installer is available.** Download [SherlockPC-v0.1-Setup.exe](https://github.com/fireaideveloper/StateVeyra/releases/download/v0.1/SherlockPC-v0.1-Setup.exe) from the [release page](https://github.com/fireaideveloper/StateVeyra/releases/tag/v0.1), verify the checksum and run the installer. The installer bundles its Python backend; users do not need Python, Node.js or Rust. WebView2 Runtime is required. The source ZIP is for development and does not contain the installer.
+**The v0.1.1 Windows installer is available.** Download [StateVeyra-v0.1.1-Setup.exe](https://github.com/fireaideveloper/StateVeyra/releases/download/v0.1.1/StateVeyra-v0.1.1-Setup.exe) from the [release page](https://github.com/fireaideveloper/StateVeyra/releases/tag/v0.1.1), verify the checksum and run the installer. The installer bundles its Python backend; users do not need Python, Node.js or Rust. WebView2 Runtime is required. The source ZIP is for development and does not contain the installer.
 
 To try the source now, use [Development](#development). This documentation update does not certify native installer, tray or autostart behavior.
 
-Compare the installer hash with the published [SHA256SUMS.txt](https://github.com/fireaideveloper/StateVeyra/releases/download/v0.1/SHA256SUMS.txt) using this PowerShell command from your download folder:
+Compare the installer hash with the published [SHA256SUMS.txt](https://github.com/fireaideveloper/StateVeyra/releases/download/v0.1.1/SHA256SUMS.txt) using this PowerShell command from your download folder:
 
 ```powershell
-Get-FileHash .\SherlockPC-v0.1-Setup.exe -Algorithm SHA256
+Get-FileHash .\StateVeyra-v0.1.1-Setup.exe -Algorithm SHA256
 ```
 
 ## Features
 
 ![Observe system measurements, compare historical baselines, investigate evidence](docs/assets/feature-strip.svg)
 
-| Feature | Available in v0.1 |
+| Feature | Available in v0.1.1.1 |
 |---|---|
 | Live overview | CPU, RAM, swap, process count and recent saved states |
 | Automatic history | A native worker targets one measurement about every 10 seconds |
@@ -247,9 +247,9 @@ When [reporting an issue](https://github.com/fireaideveloper/StateVeyra/issues),
 
 ## Release and contributing
 
-The source version is **0.1.1**; the published legacy binary remains **0.1**. Read the [release notes](RELEASE_NOTES_v0.1.md), follow the [Windows build guide](docs/desktop.md), and check the [Releases page](https://github.com/fireaideveloper/StateVeyra/releases) for publication. The [v0.1 release](https://github.com/fireaideveloper/StateVeyra/releases/tag/v0.1) includes a Windows x64 installer and SHA-256 checksum file.
+The current release is [**v0.1.1**](https://github.com/fireaideveloper/StateVeyra/releases/tag/v0.1.1), with a Windows x64 installer and SHA-256 checksum file. Read the [release notes](RELEASE_NOTES_v0.1.1.md) and [Windows build guide](docs/desktop.md). The [legacy v0.1 release](https://github.com/fireaideveloper/StateVeyra/releases/tag/v0.1) remains available under its original name.
 
-Read the [migration and release gate](RELEASE_NOTES_v0.1.1.md) before installing or distributing a new build. Before publishing a new release, build the installer on Windows x64 and verify installation, offline launch, tray hide/show, continued collection, exit, startup preferences, history clearing and all twelve languages. [Windows CI](.github/workflows/windows-candidate.yml) defines a manually triggered build; the Source quality badge reflects automated Python and desktop UI checks, not native installer certification.
+Read the [migration and release notes](RELEASE_NOTES_v0.1.1.md) before installing or distributing a new build. Before publishing a new release, build the installer on Windows x64 and verify installation, offline launch, tray hide/show, continued collection, exit, startup preferences, history clearing and all twelve languages. [Windows CI](.github/workflows/windows-candidate.yml) builds candidates on version-changing pull requests or manual dispatch; the Source quality badge reflects automated Python and desktop UI checks, not native installer certification.
 
 For contributions, open an [issue](https://github.com/fireaideveloper/StateVeyra/issues) to explain a bug or proposed improvement. Fork the repository, create a focused branch, run the relevant [source checks](#source-checks), and open a pull request with reproduction steps or before/after behavior. Keep code and documentation claims aligned, and remove personal history from attachments.
 
