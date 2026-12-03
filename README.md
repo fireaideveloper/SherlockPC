@@ -70,7 +70,7 @@ Get-FileHash .\StateVeyra-v0.1.1-Setup.exe -Algorithm SHA256
 
 ![Observe system measurements, compare historical baselines, investigate evidence](docs/assets/feature-strip.svg)
 
-| Feature | Available in v0.1.1.1 |
+| Feature | Available in v0.1.1 |
 |---|---|
 | Live overview | CPU, RAM, swap, process count and recent saved states |
 | Automatic history | A native worker targets one measurement about every 10 seconds |
