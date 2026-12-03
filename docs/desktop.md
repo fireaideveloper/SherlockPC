@@ -1,10 +1,10 @@
 # StateVeyra desktop — v0.1.1
 
-> The released v0.1 installer and existing data directory retain the SherlockPC name for compatibility.
+> [StateVeyra v0.1.1](https://github.com/fireaideveloper/StateVeyra/releases/tag/v0.1.1) is published. The historical v0.1 installer and existing data directory retain the SherlockPC name for compatibility.
 
 [English README](../README.md) · [Русский README](../README.ru.md) · [Documentation](README.md) · [File index](files.md) · [CLI guide](cli.md)
 
-The implemented Windows desktop uses React, Tauri 2 and a bundled Python backend. The published legacy v0.1 and future validated v0.1.1 installers use NSIS; end users install the package; they do not need a Python, Node.js or Rust installation.
+The implemented Windows desktop uses React, Tauri 2 and a bundled Python backend. The published v0.1.1 installer uses NSIS; end users install the package; they do not need a Python, Node.js or Rust installation.
 
 ## Runtime and background collection
 
@@ -30,7 +30,7 @@ The backend is built by [build_desktop_sidecar.py](../build_support/build_deskto
 
 ## Storage
 
-History has no automatic retention policy in v0.1. Database size grows with
+History has no automatic retention policy in v0.1.1. Database size grows with
 collection; History/Settings expose its size and explicit confirmed clearing.
 Clearing removes records but SQLite may retain allocated pages for reuse.
 
@@ -94,7 +94,7 @@ Distribute the installer so that the native application and backend arrive toget
 
 Use the [README source checks](../README.md#source-checks) for Python, TypeScript, frontend and browser UI checks. Browser UI tests use a fixture and mock IPC; they cannot verify native integration.
 
-On Windows, check installation and launch, tray hide/show, continued sampling while hidden, exit stopping collection, sign-in autostart, one-instance behavior, opening the data folder, confirmed clearing, and offline rendering of all languages. Automated workflows: [quality](../.github/workflows/quality.yml), [Windows build](../.github/workflows/windows-candidate.yml). The historical workflow name “candidate” is not a claim that an installer is published or that native checks have passed.
+On Windows, check installation and launch, tray hide/show, continued sampling while hidden, exit stopping collection, sign-in autostart, one-instance behavior, opening the data folder, confirmed clearing, and offline rendering of all languages. Automated workflows: [quality](../.github/workflows/quality.yml), [Windows build](../.github/workflows/windows-candidate.yml). The [v0.1.1 Windows candidate build](https://github.com/fireaideveloper/StateVeyra/actions/runs/47085800821) succeeded. The maintainer reports a working installer; automated tests do not independently certify all native behaviors or in-place upgrades.
 
 ## Build troubleshooting
 

@@ -9,6 +9,6 @@ StateVeyra is the new public name of SherlockPC. The local evidence-driven diagn
 - The application identifier, Python imports, backend executable identity, database path and Windows Run value remain stable for compatibility. No database relocation or schema migration is introduced by this rebrand.
 - SherlockBench dataset and collector retain their original names.
 
-## Release gate
+## Release verification
 
-Run source checks, build the Windows x64 candidate, verify SHA-256, and test clean installation and migration, offline launch, tray, autostart, history and uninstall on Windows before publishing the new installer. Do not treat source CI as native verification.
+The [v0.1.1 release](https://github.com/fireaideveloper/StateVeyra/releases/tag/v0.1.1) is published with the Windows x64 installer and SHA-256 checksum file. [Windows candidate build](https://github.com/fireaideveloper/StateVeyra/actions/runs/47085800821) and source checks succeeded. The maintainer reports that the installer works. In-place upgrades and the complete native regression checklist have not been independently verified; source CI is not a substitute for native verification.

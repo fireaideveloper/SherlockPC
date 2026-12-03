@@ -1,22 +1,22 @@
 # StateVeyra
 
-> Ранее SherlockPC. Опубликованный установщик v0.1 сохраняет прежнее имя. Новый установщик StateVeyra пока не опубликован; оформление исходников и релизы обновляются отдельно.
+> Ранее SherlockPC. **StateVeyra v0.1.1 доступна для Windows x64.** [Первоначальный релиз SherlockPC v0.1](https://github.com/fireaideveloper/StateVeyra/releases/tag/v0.1) сохранён для истории.
 
 <p align="center">
   <img src="docs/assets/readme-banner.svg" alt="StateVeyra — локальная диагностика Windows" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://github.com/fireaideveloper/StateVeyra/releases/tag/v0.1"><img src="https://img.shields.io/github/v/release/fireaideveloper/StateVeyra?label=Release&amp;style=flat-square&amp;color=38BDF8" alt="GitHub release"></a>
+  <a href="https://github.com/fireaideveloper/StateVeyra/releases/tag/v0.1.1"><img src="https://img.shields.io/github/v/release/fireaideveloper/StateVeyra?label=Release&amp;style=flat-square&amp;color=38BDF8" alt="GitHub release"></a>
   <a href="https://github.com/fireaideveloper/StateVeyra/actions/workflows/quality.yml"><img src="https://github.com/fireaideveloper/StateVeyra/actions/workflows/quality.yml/badge.svg?branch=main" alt="Source quality"></a>
-  <a href="https://github.com/fireaideveloper/StateVeyra/releases/download/v0.1/SherlockPC-v0.1-Setup.exe"><img src="https://img.shields.io/badge/Windows-x64-0078D4?style=flat-square&amp;logo=windows" alt="Windows x64 installer"></a>
+  <a href="https://github.com/fireaideveloper/StateVeyra/releases/download/v0.1.1/StateVeyra-v0.1.1-Setup.exe"><img src="https://img.shields.io/badge/Windows-x64-0078D4?style=flat-square&amp;logo=windows" alt="Windows x64 installer"></a>
   <img src="https://img.shields.io/badge/Processing-Local-34D399?style=flat-square" alt="Local processing">
   <img src="https://img.shields.io/badge/UI-12_languages-A78BFA?style=flat-square" alt="12 interface languages">
   <a href="https://github.com/fireaideveloper/StateVeyra/stargazers"><img src="https://img.shields.io/github/stars/fireaideveloper/StateVeyra?style=flat-square&amp;label=Stars" alt="GitHub stars"></a>
 </p>
 
 <p align="center"><strong>Диагностика Windows с локальной историей и проверяемыми выводами.</strong></p>
-<p align="center"><a href="https://github.com/fireaideveloper/StateVeyra/releases/download/v0.1/SherlockPC-v0.1-Setup.exe"><strong>Скачать установщик v0.1 (SherlockPC)</strong></a> · <a href="https://github.com/fireaideveloper/StateVeyra/releases/tag/v0.1">Релиз v0.1</a> · <a href="https://github.com/fireaideveloper/StateVeyra/releases/download/v0.1/SHA256SUMS.txt">SHA-256</a></p>
+<p align="center"><a href="https://github.com/fireaideveloper/StateVeyra/releases/download/v0.1.1/StateVeyra-v0.1.1-Setup.exe"><strong>Скачать установщик Windows</strong></a> · <a href="https://github.com/fireaideveloper/StateVeyra/releases/tag/v0.1.1">Релиз v0.1.1</a> · <a href="https://github.com/fireaideveloper/StateVeyra/releases/download/v0.1.1/SHA256SUMS.txt">SHA-256</a></p>
 
 [English](README.md) · **Русский** · [Документация](docs/README.md) · [Релизы](https://github.com/fireaideveloper/StateVeyra/releases) · [Сообщить об ошибке](https://github.com/fireaideveloper/StateVeyra/issues)
 
@@ -26,9 +26,9 @@
 
 Запустите ограниченную проверку текущего состояния относительно прошлых замеров. Проследите вывод до подтверждающих данных, изучите ход проверки и границы заключения. Desktop использует детерминированные правила и работает без облачной LLM.
 
-**Исходники v0.1.1 · установщик v0.1 под прежним именем · Windows x64 · Локальная обработка · 12 языков интерфейса**
+**v0.1.1 доступна · Windows x64 · Локальная обработка · 12 языков интерфейса**
 
-Версия исходников — [0.1.1](VERSION); Python, npm, Cargo и Tauri используют 0.1.1. Опубликованный бинарный релиз v0.1 сохраняет прежнее имя SherlockPC. Установщик Windows доступен в опубликованном релизе v0.1; архитектурные документы также содержат будущие планы. Нативное поведение в рамках этого обновления документации повторно не проверялось.
+Версия — [0.1.1](VERSION); Python, npm, Cargo и Tauri используют 0.1.1. Установщик Windows опубликован; архитектурные документы также содержат будущие планы. Автоматические сборки и проверки исходников прошли успешно; автор подтвердил работоспособность установщика. Обновление поверх старой версии отдельно не проверено.
 
 ## Содержание
 
@@ -46,7 +46,7 @@
 
 | Задача | Куда перейти |
 |---|---|
-| Установить приложение | [Скачать установщик](https://github.com/fireaideveloper/StateVeyra/releases/download/v0.1/SherlockPC-v0.1-Setup.exe), затем [инструкция](#как-пользоваться) |
+| Установить приложение | [Скачать установщик](https://github.com/fireaideveloper/StateVeyra/releases/download/v0.1.1/StateVeyra-v0.1.1-Setup.exe), затем [инструкция](#как-пользоваться) |
 | Читать на английском | [English README](README.md) |
 | Узнать изменения v0.1.1 | [Заметки к релизу](RELEASE_NOTES_v0.1.1.md) |
 | Запустить или собрать исходники | [Desktop guide](docs/desktop.md) |
@@ -54,21 +54,21 @@
 | Изучить дальнейшую архитектуру | [Архитектура](docs/architecture.md) и [модель угроз](docs/threat-model.md) — проектные документы |
 | Использовать Python-инструменты | [CLI guide](docs/cli.md) |
 
-**Установщик Windows v0.1 доступен.** Скачайте [SherlockPC-v0.1-Setup.exe](https://github.com/fireaideveloper/StateVeyra/releases/download/v0.1/SherlockPC-v0.1-Setup.exe) со [страницы релиза](https://github.com/fireaideveloper/StateVeyra/releases/tag/v0.1), проверьте контрольную сумму и запустите установщик. Backend входит в установщик; пользователю не нужны Python, Node.js и Rust. Требуется WebView2 Runtime. ZIP с исходниками предназначен для разработки и не содержит установщика.
+**Установщик Windows v0.1.1 доступен.** Скачайте [StateVeyra-v0.1.1-Setup.exe](https://github.com/fireaideveloper/StateVeyra/releases/download/v0.1.1/StateVeyra-v0.1.1-Setup.exe) со [страницы релиза](https://github.com/fireaideveloper/StateVeyra/releases/tag/v0.1.1), проверьте контрольную сумму и запустите установщик. Backend входит в установщик; пользователю не нужны Python, Node.js и Rust. Требуется WebView2 Runtime. ZIP с исходниками предназначен для разработки и не содержит установщика.
 
 Для запуска исходников сейчас перейдите к [разработке](#разработка). Это обновление документации не подтверждает нативную проверку установщика, трея или автозапуска.
 
-Сравните контрольную сумму установщика с опубликованным файлом [SHA256SUMS.txt](https://github.com/fireaideveloper/StateVeyra/releases/download/v0.1/SHA256SUMS.txt) с помощью PowerShell из папки загрузок:
+Сравните контрольную сумму установщика с опубликованным файлом [SHA256SUMS.txt](https://github.com/fireaideveloper/StateVeyra/releases/download/v0.1.1/SHA256SUMS.txt) с помощью PowerShell из папки загрузок:
 
 ```powershell
-Get-FileHash .\SherlockPC-v0.1-Setup.exe -Algorithm SHA256
+Get-FileHash .\StateVeyra-v0.1.1-Setup.exe -Algorithm SHA256
 ```
 
 ## Возможности
 
 ![Наблюдение за системой, сравнение с историей и проверка выводов по фактам](docs/assets/feature-strip.svg)
 
-| Возможность | Что доступно в v0.1 |
+| Возможность | Что доступно в v0.1.1 |
 |---|---|
 | Обзор состояния | CPU, RAM, подкачка, число процессов и последние замеры |
 | Автоматическая история | Native worker стремится снимать состояние примерно каждые 10 секунд |
@@ -155,11 +155,11 @@ Rust runtime продолжает работу в трее. Backend запуск
 
 Точный путь виден в «Истории» и «Настройках». Для разработки и тестов доступна переменная `SHERLOCK_DB_PATH`. Отдельные CLI-инструменты могут использовать другие базы; см. [CLI guide](docs/cli.md).
 
-В v0.1 нет автоматического ограничения срока хранения истории. Размер базы растёт во время сбора; «История» и «Настройки» показывают размер и позволяют очистить записи с подтверждением. После удаления записей SQLite может сохранить выделенные страницы для повторного использования.
+В v0.1.1 нет автоматического ограничения срока хранения истории. Размер базы растёт во время сбора; «История» и «Настройки» показывают размер и позволяют очистить записи с подтверждением. После удаления записей SQLite может сохранить выделенные страницы для повторного использования.
 
 Для резервной копии завершите приложение через трей и скопируйте **всю папку данных**. Очистка состояний необратима и требует подтверждения; после неё начинается новая история. Метаданные процессов и пути могут содержать личную информацию: не включайте личную базу в публичные архивы.
 
-[Модель угроз](docs/threat-model.md) описывает более широкие цели безопасности, а не подтверждает реализацию всех запланированных защит в v0.1.
+[Модель угроз](docs/threat-model.md) описывает более широкие цели безопасности, а не подтверждает реализацию всех запланированных защит в v0.1.1.
 
 ## Разработка
 
@@ -245,9 +245,9 @@ npm run test:ui
 
 ## Релиз и участие
 
-Версия исходников — **0.1.1**, опубликованный установщик — **0.1**. См. [заметки к релизу](RELEASE_NOTES_v0.1.1.md), [инструкцию сборки Windows](docs/desktop.md) и [страницу релизов](https://github.com/fireaideveloper/StateVeyra/releases). [Релиз v0.1](https://github.com/fireaideveloper/StateVeyra/releases/tag/v0.1) содержит установщик Windows x64 и файл SHA-256.
+Текущий [релиз **v0.1.1**](https://github.com/fireaideveloper/StateVeyra/releases/tag/v0.1.1) содержит установщик Windows x64 и файл SHA-256. См. [заметки к релизу](RELEASE_NOTES_v0.1.1.md) и [инструкцию сборки Windows](docs/desktop.md). [Предыдущий релиз v0.1](https://github.com/fireaideveloper/StateVeyra/releases/tag/v0.1) сохранён под прежним названием.
 
-Перед установкой новой сборки завершите работу старой версии, создайте резервную копию `%LOCALAPPDATA%\SherlockPC\data` и удалите старое приложение без удаления данных. Обновление поверх старого установщика пока не проверено. Перед публикацией новой версии соберите установщик на Windows x64 и проверьте установку, запуск офлайн, скрытие и показ окна, сбор в трее, выход, настройки автозапуска, очистку истории и все двенадцать языков. [Windows CI](.github/workflows/windows-candidate.yml) описывает сборку с ручным запуском; бейдж Source quality показывает результат автоматических проверок Python и desktop UI, а не сертификацию установщика.
+Перед установкой новой сборки завершите работу старой версии, создайте резервную копию `%LOCALAPPDATA%\SherlockPC\data` и удалите старое приложение без удаления данных. Обновление поверх старого установщика пока не проверено. Перед публикацией новой версии соберите установщик на Windows x64 и проверьте установку, запуск офлайн, скрытие и показ окна, сбор в трее, выход, настройки автозапуска, очистку истории и все двенадцать языков. [Windows CI](.github/workflows/windows-candidate.yml) собирает кандидаты при изменении VERSION в pull request или при ручном запуске; бейдж Source quality показывает результат автоматических проверок Python и desktop UI, а не сертификацию установщика.
 
 Для участия откройте [issue](https://github.com/fireaideveloper/StateVeyra/issues) с описанием ошибки или улучшения. Сделайте fork, создайте отдельную ветку, выполните подходящие [проверки исходников](#проверки-исходников) и откройте pull request с шагами воспроизведения или сравнением поведения до и после. Согласуйте документацию с кодом и уберите личную историю из вложений.
 

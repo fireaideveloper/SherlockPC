@@ -27,6 +27,7 @@ Every project file below links to its actual relative path. This index describes
 | [PACKAGE_DESKTOP_WINDOWS.cmd](../PACKAGE_DESKTOP_WINDOWS.cmd) | cmd |
 | [README.md](../README.md) | md |
 | [README.ru.md](../README.ru.md) | md |
+| [RELEASE_NOTES_v0.1.1.md](../RELEASE_NOTES_v0.1.1.md) | md |
 | [RELEASE_NOTES_v0.1.md](../RELEASE_NOTES_v0.1.md) | md |
 | [RUN_COLLECTOR.cmd](../RUN_COLLECTOR.cmd) | cmd |
 | [RUN_DESKTOP_DEV.cmd](../RUN_DESKTOP_DEV.cmd) | cmd |

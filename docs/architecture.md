@@ -2,7 +2,7 @@
 
 [English README](../README.md) · [Русский README](../README.ru.md) · [Documentation](README.md) · [Desktop guide](desktop.md) · [File index](files.md)
 
-> **Design document:** this page includes future architecture and security goals beyond the released v0.1 desktop. For current behavior, see the READMEs and desktop guide.
+> **Design document:** this page includes future architecture and security goals beyond the released v0.1.1 desktop. For current behavior, see the READMEs and desktop guide.
 
 > **Статус:** design / MVP  
 > **Платформа MVP:** Windows  
