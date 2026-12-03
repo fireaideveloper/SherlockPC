@@ -181,7 +181,7 @@
   "deviationBelow": "{metric}이 허용 범위를 넘어 과거 P10–P90 범위보다 낮습니다.",
   "supportedRule": "{metric} ≥ {threshold}% 관측. 신호는 근거가 있지만 인과관계는 확인되지 않았습니다.",
   "insufficientRule": "상대 편차가 {metric} ≥ {threshold}% 신호 기준을 충족하지 않습니다.",
-  "trayOpen": "SherlockPC 열기",
+  "trayOpen": "StateVeyra 열기",
   "trayExit": "종료 — 수집 중지",
-  "trayTooltip": "SherlockPC — 로컬 기록 수집 중"
+  "trayTooltip": "StateVeyra — 로컬 기록 수집 중"
 }

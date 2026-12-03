@@ -1,4 +1,4 @@
-# SherlockPC file index
+# StateVeyra file index
 
 [English README](../README.md) · [Русский README](../README.ru.md) · [Documentation](README.md) · **File index**
 

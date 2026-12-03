@@ -1,4 +1,4 @@
-# SherlockPC Python tools
+# StateVeyra Python tools
 
 [English README](../README.md) · [Русский README](../README.ru.md) · [Documentation](README.md) · [Desktop guide](desktop.md) · [File index](files.md)
 

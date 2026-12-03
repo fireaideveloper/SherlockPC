@@ -125,13 +125,13 @@ pub fn setup(app: &mut tauri::App) -> Result<(), Box<dyn std::error::Error>> {
         .and_then(|dir| fs::read_to_string(dir.join("locale.txt")).ok())
         .filter(|value| locale_catalog(value).is_ok()).unwrap_or_else(|| "en".into());
     let catalog = locale_catalog(&locale).map_err(std::io::Error::other)?;
-    let open = MenuItem::with_id(app, "open", catalog["trayOpen"].as_str().unwrap_or("Open SherlockPC"), true, None::<&str>)?;
+    let open = MenuItem::with_id(app, "open", catalog["trayOpen"].as_str().unwrap_or("Open StateVeyra"), true, None::<&str>)?;
     let quit = MenuItem::with_id(app, "quit", catalog["trayExit"].as_str().unwrap_or("Exit — stop collecting"), true, None::<&str>)?;
     let menu = Menu::with_items(app, &[&open, &quit])?;
     app.manage(TrayLabels { open, quit, locale: Mutex::new(locale) });
     let mut builder = TrayIconBuilder::with_id("sherlock-monitor")
         .menu(&menu)
-        .tooltip(catalog["trayTooltip"].as_str().unwrap_or("SherlockPC"))
+        .tooltip(catalog["trayTooltip"].as_str().unwrap_or("StateVeyra"))
         .show_menu_on_left_click(false)
         .on_menu_event(|app, event| match event.id.as_ref() {
             "open" => show_main(app),

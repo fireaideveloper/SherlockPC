@@ -1,7 +1,7 @@
 @echo off
 setlocal EnableExtensions DisableDelayedExpansion
 cd /d "%~dp0"
-title SherlockPC v0.1 - Windows Release Builder
+title StateVeyra v0.1.1 - Windows Release Builder
 
 set "NO_PAUSE="
 if /I "%~1"=="--ci" set "NO_PAUSE=1"
@@ -11,7 +11,7 @@ set "CARGO_TARGET_DIR=%CD%\desktop\src-tauri\target"
 
 cls
 echo ============================================================
-echo   SherlockPC v%VERSION% - Windows Release Builder
+echo   StateVeyra v%VERSION% - Windows Release Builder
 echo   Observe ^& Investigate
 echo ============================================================
 echo.
@@ -19,7 +19,7 @@ echo.
 echo [1/9] Checking release files...
 if not exist "desktop\package.json" (echo ERROR: desktop\package.json is missing. & goto :fail)
 if not exist "desktop\src-tauri\tauri.conf.json" (echo ERROR: Tauri config is missing. & goto :fail)
-if not exist "desktop\src-tauri\icons\icon.ico" (echo ERROR: SherlockPC icon is missing. & goto :fail)
+if not exist "desktop\src-tauri\icons\icon.ico" (echo ERROR: StateVeyra icon is missing. & goto :fail)
 if not exist "desktop\src-tauri\binaries\.gitkeep" (echo ERROR: desktop\src-tauri\binaries is missing. & goto :fail)
 if not exist "tests\test_telemetry.py" (echo ERROR: Python test suite is missing from tests\. Re-extract the full release archive. & goto :fail)
 if exist "desktop\src-tauri\binares" (echo ERROR: legacy typo folder desktop\src-tauri\binares still exists. & goto :fail)
@@ -115,14 +115,14 @@ if errorlevel 1 goto :fail
 
 echo.
 echo ============================================================
-echo   SHERLOCKPC v%VERSION% IS READY
+echo   STATEVEYRA v%VERSION% IS READY
 echo ============================================================
 echo.
 echo Release folder:
 echo   %RELEASE_DIR%
 echo.
 echo Files:
-echo   SherlockPC-v%VERSION%-Setup.exe   ^<- publish this for users
+echo   StateVeyra-v%VERSION%-Setup.exe   ^<- publish this for users
 echo   SHA256SUMS.txt                    ^<- integrity hash
 echo   RELEASE_NOTES.md                  ^<- GitHub release text
 echo.

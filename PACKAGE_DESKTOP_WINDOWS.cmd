@@ -1,7 +1,7 @@
 @echo off
 setlocal EnableExtensions DisableDelayedExpansion
 cd /d "%~dp0"
-title SherlockPC - Package existing Windows build
+title StateVeyra - Package existing Windows build
 set "PY_CMD=python"
 python --version >nul 2>&1
 if errorlevel 1 set "PY_CMD=py -3"

@@ -1,16 +1,16 @@
-# Threat Model и приватность SherlockPC
+# Threat Model и приватность StateVeyra
 
 [English README](../README.md) · [Русский README](../README.ru.md) · [Documentation](README.md) · [Desktop guide](desktop.md) · [File index](files.md)
 
 > **Design document:** this page includes future architecture and security goals beyond the released v0.1 desktop. For current behavior, see the READMEs and desktop guide.
 
-> SherlockPC наблюдает за локальной системой, поэтому privacy и security являются частью архитектуры, а не дополнительной настройкой.
+> StateVeyra наблюдает за локальной системой, поэтому privacy и security являются частью архитектуры, а не дополнительной настройкой.
 
 ![Privacy flow](assets/privacy-flow.svg)
 
 ## 1. Цели безопасности
 
-SherlockPC должен обеспечивать четыре свойства:
+StateVeyra должен обеспечивать четыре свойства:
 
 ### Local-first
 
@@ -341,7 +341,7 @@ Sherlock может показывать:
 
 ## 9. Security non-goals
 
-SherlockPC не является:
+StateVeyra не является:
 
 - antivirus engine;
 - EDR;

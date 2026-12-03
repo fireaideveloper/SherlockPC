@@ -41,13 +41,13 @@ def require_gui_executable(path: Path) -> None:
         if struct.unpack_from('<H', optional)[0] not in (0x10b, 0x20b):
             raise ValueError(f'Unsupported PE optional header: {path}')
         if struct.unpack_from('<H', optional, 68)[0] != 2:
-            raise ValueError('SherlockPC is a console executable. Rebuild with windows_subsystem = "windows" before packaging.')
+            raise ValueError('StateVeyra is a console executable. Rebuild with windows_subsystem = "windows" before packaging.')
 
 
 def package_release(root: Path = ROOT) -> Path:
     version, native_version = release_metadata(root)
     target = root / 'desktop/src-tauri/target/release'
-    installer = target / 'bundle/nsis' / f'SherlockPC_{native_version}_x64-setup.exe'
+    installer = target / 'bundle/nsis' / f'StateVeyra_{native_version}_x64-setup.exe'
     notes = root / f'RELEASE_NOTES_v{version}.md'
     for path in (target / 'sherlockpc.exe', installer, notes):
         if not path.is_file() or path.stat().st_size == 0:
@@ -62,7 +62,7 @@ def package_release(root: Path = ROOT) -> Path:
         raise FileExistsError(f'Previous release backup exists; review it before retrying: {backup}')
     stage = Path(tempfile.mkdtemp(prefix='release-stage-', dir=root))
     try:
-        name = f'SherlockPC-v{version}-Setup.exe'
+        name = f'StateVeyra-v{version}-Setup.exe'
         shutil.copy2(installer, stage / name)
         shutil.copy2(notes, stage / 'RELEASE_NOTES.md')
         checksum = sha256(stage / name)

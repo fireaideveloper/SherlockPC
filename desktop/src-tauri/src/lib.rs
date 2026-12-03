@@ -33,10 +33,10 @@ async fn run_backend_sidecar(app: &tauri::AppHandle, payload: &Value) -> Result<
     // tauri-plugin-shell launches Windows sidecars with CREATE_NO_WINDOW.
     // Keep the Python console build: its redirected stdout is our JSON pipe.
     let command = app.shell().sidecar(SIDECAR_NAME)
-        .map_err(|error| format!("cannot resolve bundled Sherlock backend: {error}"))?
+        .map_err(|error| format!("cannot resolve bundled StateVeyra backend: {error}"))?
         .args(["--request-json", request.as_str()]);
     let output = command.output().await
-        .map_err(|error| format!("cannot start bundled Sherlock backend: {error}"))?;
+        .map_err(|error| format!("cannot start bundled StateVeyra backend: {error}"))?;
     let stdout = std::str::from_utf8(&output.stdout)
         .map_err(|error| format!("backend output is not valid UTF-8 JSON: {error}"))?;
     let stderr = String::from_utf8_lossy(&output.stderr);
@@ -98,6 +98,7 @@ pub fn run() {
         }))
         .plugin(tauri_plugin_shell::init())
         .plugin(tauri_plugin_autostart::Builder::new()
+            // Keep the legacy Windows Run value so existing autostart preferences are retained.
             .app_name("SherlockPC")
             .args(["--background"])
             .build())
@@ -128,5 +129,5 @@ pub fn run() {
             background::startup_status, background::set_startup_enabled, background::set_locale
         ])
         .run(tauri::generate_context!())
-        .expect("error while running SherlockPC desktop");
+        .expect("error while running StateVeyra desktop");
 }

@@ -311,7 +311,7 @@ export default function App() {
           <Mark />
           <div>
             <strong>
-              SherlockPC <small>v0.1</small>
+              StateVeyra <small>v0.1.1</small>
             </strong>
             <span>{t("Observe & investigate")}</span>
           </div>

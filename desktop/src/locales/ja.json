@@ -181,7 +181,7 @@
   "deviationBelow": "{metric}は過去のP10–P90範囲を許容幅以上に下回っています。",
   "supportedRule": "{metric} ≥ {threshold}%を観測。シグナルには裏付けがありますが、原因とは確認されていません。",
   "insufficientRule": "相対偏差は{metric} ≥ {threshold}%のシグナル条件を満たしていません。",
-  "trayOpen": "SherlockPCを開く",
+  "trayOpen": "StateVeyraを開く",
   "trayExit": "終了 — 収集を停止",
-  "trayTooltip": "SherlockPC — ローカル履歴を収集中"
+  "trayTooltip": "StateVeyra — ローカル履歴を収集中"
 }

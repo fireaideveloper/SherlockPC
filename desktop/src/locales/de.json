@@ -112,7 +112,7 @@
   "Raw technical details": "Technische Originaldetails",
   "An operation failed. Check the details and try again.": "Ein Vorgang ist fehlgeschlagen. Prüfen Sie die Details und versuchen Sie es erneut.",
   "Retry": "Erneut versuchen",
-  "Tray help": "Nach dem Schließen läuft die Erfassung im Infobereich weiter. Wählen Sie dort „Beenden — Erfassung stoppen“, um SherlockPC zu beenden.",
+  "Tray help": "Nach dem Schließen läuft die Erfassung im Infobereich weiter. Wählen Sie dort „Beenden — Erfassung stoppen“, um StateVeyra zu beenden.",
   "Storage help": "Jede System- und Prozessmessung wird automatisch in sherlock.db gespeichert.",
   "case": "PRÜFUNG #{id}",
   "checked": "Geprüft um {time} · Der Bericht bleibt bis zur nächsten Untersuchung unverändert.",
@@ -181,7 +181,7 @@
   "deviationBelow": "{metric} liegt unter dem historischen P10–P90-Bereich, außerhalb der Toleranz.",
   "supportedRule": "Beobachtet: {metric} ≥ {threshold} %. Das Signal ist belegt, seine ursächliche Rolle nicht.",
   "insufficientRule": "Die relative Abweichung erfüllt nicht die Signalregel {metric} ≥ {threshold} %.",
-  "trayOpen": "SherlockPC öffnen",
+  "trayOpen": "StateVeyra öffnen",
   "trayExit": "Beenden — Erfassung stoppen",
-  "trayTooltip": "SherlockPC — lokaler Verlauf wird erfasst"
+  "trayTooltip": "StateVeyra — lokaler Verlauf wird erfasst"
 }
