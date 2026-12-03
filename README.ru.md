@@ -253,7 +253,7 @@ npm run test:ui
 
 ## Ссылки и лицензии
 
-[GitHub](https://github.com/fireaideveloper/StateVeyra) · [Релизы](https://github.com/fireaideveloper/StateVeyra/releases) · [Ошибки](https://github.com/fireaideveloper/StateVeyra/issues) · [SherlockBench: Kaggle](https://www.kaggle.com/datasets/fireaideveloper/sherlockbench-windows-workload-telemetry) · [SherlockBench: Hugging Face](https://huggingface.co/datasets/fireaideveloper/SherlockBench)
+[GitHub](https://github.com/fireaideveloper/StateVeyra) · [Релизы](https://github.com/fireaideveloper/StateVeyra/releases) · [Ошибки](https://github.com/fireaideveloper/StateVeyra/issues) · [Windows Workload Telemetry: Kaggle](https://www.kaggle.com/datasets/fireaideveloper/sherlockbench-windows-workload-telemetry) · [Windows Workload Telemetry: Hugging Face](https://huggingface.co/datasets/fireaideveloper/SherlockBench)
 
 Лицензии сторонних шрифтов находятся в [licenses](licenses). В исходном архиве нет корневого `LICENSE` проекта: лицензии шрифтов относятся к соответствующим шрифтам, а не ко всему приложению.
 

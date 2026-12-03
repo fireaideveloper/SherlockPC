@@ -7,7 +7,7 @@ StateVeyra is the new public name of SherlockPC. The local evidence-driven diagn
 - This version changes the public product name and Windows installer filename. Existing v0.1 releases are preserved under their original names.
 - Before installing, exit the old app completely (including its tray), back up `%LOCALAPPDATA%\\SherlockPC\\data`, then uninstall the previous app. Do not select any option that deletes app data. Restore the backup if needed before starting the new app. In-place installer upgrade across the name change is not certified.
 - The application identifier, Python imports, backend executable identity, database path and Windows Run value remain stable for compatibility. No database relocation or schema migration is introduced by this rebrand.
-- SherlockBench dataset and collector retain their original names.
+- The dataset is now publicly titled Windows Workload Telemetry. Its original repository identifiers, schema and filenames remain unchanged for reproducibility; the historical SherlockBench collector retains its existing name.
 
 ## Release verification
 
