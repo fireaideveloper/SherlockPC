@@ -112,7 +112,7 @@
   "Raw technical details": "Detalles técnicos originales",
   "An operation failed. Check the details and try again.": "La operación falló. Revisa los detalles e inténtalo de nuevo.",
   "Retry": "Reintentar",
-  "Tray help": "Al cerrar la ventana, la recopilación continúa en la bandeja. Usa «Salir — detener recopilación» para detener SherlockPC.",
+  "Tray help": "Al cerrar la ventana, la recopilación continúa en la bandeja. Usa «Salir — detener recopilación» para detener StateVeyra.",
   "Storage help": "Cada medición del sistema y los procesos se guarda automáticamente en sherlock.db.",
   "case": "CASO #{id}",
   "checked": "Revisado a las {time} · El informe cambia con la próxima investigación.",
@@ -181,7 +181,7 @@
   "deviationBelow": "{metric} está por debajo del rango histórico P10–P90 y la tolerancia.",
   "supportedRule": "Se observa {metric} ≥ {threshold}%. La señal está respaldada, su papel causal no.",
   "insufficientRule": "La desviación relativa no alcanza {metric} ≥ {threshold}%.",
-  "trayOpen": "Abrir SherlockPC",
+  "trayOpen": "Abrir StateVeyra",
   "trayExit": "Salir — detener recopilación",
-  "trayTooltip": "SherlockPC — recopilando historial local"
+  "trayTooltip": "StateVeyra — recopilando historial local"
 }

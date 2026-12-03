@@ -112,7 +112,7 @@
   "Raw technical details": "Détails techniques bruts",
   "An operation failed. Check the details and try again.": "L’opération a échoué. Consultez les détails et réessayez.",
   "Retry": "Réessayer",
-  "Tray help": "La collecte continue dans la zone de notification après la fermeture de la fenêtre. Choisissez « Quitter — arrêter la collecte » pour arrêter SherlockPC.",
+  "Tray help": "La collecte continue dans la zone de notification après la fermeture de la fenêtre. Choisissez « Quitter — arrêter la collecte » pour arrêter StateVeyra.",
   "Storage help": "Chaque mesure du système et des processus est enregistrée automatiquement dans sherlock.db.",
   "case": "ANALYSE #{id}",
   "checked": "Vérifié à {time} · Le rapport reste fixe jusqu’à la prochaine analyse.",
@@ -181,7 +181,7 @@
   "deviationBelow": "{metric} est sous la plage historique P10–P90 au-delà de la tolérance.",
   "supportedRule": "Observation : {metric} ≥ {threshold} %. Le signal est étayé, son rôle causal ne l’est pas.",
   "insufficientRule": "L’écart relatif n’atteint pas le seuil {metric} ≥ {threshold} %.",
-  "trayOpen": "Ouvrir SherlockPC",
+  "trayOpen": "Ouvrir StateVeyra",
   "trayExit": "Quitter — arrêter la collecte",
-  "trayTooltip": "SherlockPC — collecte de l’historique local"
+  "trayTooltip": "StateVeyra — collecte de l’historique local"
 }

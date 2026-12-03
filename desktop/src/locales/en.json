@@ -112,7 +112,7 @@
   "Raw technical details": "Raw technical details",
   "An operation failed. Check the details and try again.": "An operation failed. Check the details and try again.",
   "Retry": "Retry",
-  "Tray help": "Closing the window keeps collecting in the tray. Use “Exit — stop collecting” in the tray menu to stop SherlockPC.",
+  "Tray help": "Closing the window keeps collecting in the tray. Use “Exit — stop collecting” in the tray menu to stop StateVeyra.",
   "Storage help": "Every system and process sample is saved automatically in sherlock.db.",
   "case": "CASE #{id}",
   "checked": "Checked at {time} · The report stays fixed until your next investigation.",
@@ -181,7 +181,7 @@
   "deviationBelow": "{metric} is below the historical P10–P90 range beyond the tolerance.",
   "supportedRule": "Observed {metric} ≥ {threshold}%; the signal is supported, its causal role is not.",
   "insufficientRule": "Relative deviation does not meet the {metric} ≥ {threshold}% signal rule.",
-  "trayOpen": "Open SherlockPC",
+  "trayOpen": "Open StateVeyra",
   "trayExit": "Exit — stop collecting",
-  "trayTooltip": "SherlockPC — collecting local history"
+  "trayTooltip": "StateVeyra — collecting local history"
 }

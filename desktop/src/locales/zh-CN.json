@@ -112,7 +112,7 @@
   "Raw technical details": "原始技术详情",
   "An operation failed. Check the details and try again.": "操作失败。请查看详情后重试。",
   "Retry": "重试",
-  "Tray help": "关闭窗口后，采集会在系统托盘中继续。选择托盘菜单中的“退出 — 停止采集”可停止 SherlockPC。",
+  "Tray help": "关闭窗口后，采集会在系统托盘中继续。选择托盘菜单中的“退出 — 停止采集”可停止 StateVeyra。",
   "Storage help": "系统和进程的每次测量都会自动保存在 sherlock.db 中。",
   "case": "调查 #{id}",
   "checked": "检查时间 {time} · 报告将在下次调查时更新。",
@@ -181,7 +181,7 @@
   "deviationBelow": "{metric} 低于历史 P10–P90 范围，且超出容差。",
   "supportedRule": "观测到 {metric} ≥ {threshold}%。信号有证据支持，但因果作用尚未确认。",
   "insufficientRule": "相对偏差未达到 {metric} ≥ {threshold}% 的信号阈值。",
-  "trayOpen": "打开 SherlockPC",
+  "trayOpen": "打开 StateVeyra",
   "trayExit": "退出 — 停止采集",
-  "trayTooltip": "SherlockPC — 正在采集本地历史"
+  "trayTooltip": "StateVeyra — 正在采集本地历史"
 }

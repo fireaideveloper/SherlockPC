@@ -9,14 +9,14 @@
 <p align="center">
   <a href="https://github.com/fireaideveloper/StateVeyra/releases/tag/v0.1"><img src="https://img.shields.io/github/v/release/fireaideveloper/StateVeyra?label=Release&amp;style=flat-square&amp;color=38BDF8" alt="GitHub release"></a>
   <a href="https://github.com/fireaideveloper/StateVeyra/actions/workflows/quality.yml"><img src="https://github.com/fireaideveloper/StateVeyra/actions/workflows/quality.yml/badge.svg?branch=main" alt="Source quality"></a>
-  <a href="https://github.com/fireaideveloper/StateVeyra/releases/download/v0.1/StateVeyra-v0.1-Setup.exe"><img src="https://img.shields.io/badge/Windows-x64-0078D4?style=flat-square&amp;logo=windows" alt="Windows x64 installer"></a>
+  <a href="https://github.com/fireaideveloper/StateVeyra/releases/download/v0.1/SherlockPC-v0.1-Setup.exe"><img src="https://img.shields.io/badge/Windows-x64-0078D4?style=flat-square&amp;logo=windows" alt="Windows x64 installer"></a>
   <img src="https://img.shields.io/badge/Processing-Local-34D399?style=flat-square" alt="Local processing">
   <img src="https://img.shields.io/badge/UI-12_languages-A78BFA?style=flat-square" alt="12 interface languages">
   <a href="https://github.com/fireaideveloper/StateVeyra/stargazers"><img src="https://img.shields.io/github/stars/fireaideveloper/StateVeyra?style=flat-square&amp;label=Stars" alt="GitHub stars"></a>
 </p>
 
 <p align="center"><strong>Evidence-driven Windows diagnostics, with local system history and explainable findings.</strong></p>
-<p align="center"><a href="https://github.com/fireaideveloper/StateVeyra/releases/download/v0.1/StateVeyra-v0.1-Setup.exe"><strong>Download Windows installer</strong></a> · <a href="https://github.com/fireaideveloper/StateVeyra/releases/tag/v0.1">Release v0.1</a> · <a href="https://github.com/fireaideveloper/StateVeyra/releases/download/v0.1/SHA256SUMS.txt">SHA-256</a></p>
+<p align="center"><a href="https://github.com/fireaideveloper/StateVeyra/releases/download/v0.1/SherlockPC-v0.1-Setup.exe"><strong>Download legacy v0.1 installer</strong></a> · <a href="https://github.com/fireaideveloper/StateVeyra/releases/tag/v0.1">Release v0.1</a> · <a href="https://github.com/fireaideveloper/StateVeyra/releases/download/v0.1/SHA256SUMS.txt">SHA-256</a></p>
 
 **English** · [Русский](README.ru.md) · [Documentation](docs/README.md) · [Releases](https://github.com/fireaideveloper/StateVeyra/releases) · [Report an issue](https://github.com/fireaideveloper/StateVeyra/issues)
 
@@ -48,7 +48,7 @@ Public version: [0.1](VERSION). npm, Cargo and Tauri use the technical version `
 
 | I want to… | Open |
 |---|---|
-| Install and use StateVeyra | [Download installer](https://github.com/fireaideveloper/StateVeyra/releases/download/v0.1/StateVeyra-v0.1-Setup.exe), then [Using the app](#using-the-app) |
+| Install and use StateVeyra | [Download installer](https://github.com/fireaideveloper/StateVeyra/releases/download/v0.1/SherlockPC-v0.1-Setup.exe), then [Using the app](#using-the-app) |
 | Read in Russian | [Русский README](README.ru.md) |
 | See the v0.1 changes | [Release notes](RELEASE_NOTES_v0.1.md) |
 | Run or build the desktop app | [Desktop guide](docs/desktop.md) |
@@ -56,14 +56,14 @@ Public version: [0.1](VERSION). npm, Cargo and Tauri use the technical version `
 | Understand the long-term design | [Architecture](docs/architecture.md) and [Threat model](docs/threat-model.md) — design documents |
 | Explore Python tools | [CLI guide](docs/cli.md) |
 
-**The v0.1 Windows installer is available.** Download [StateVeyra-v0.1-Setup.exe](https://github.com/fireaideveloper/StateVeyra/releases/download/v0.1/StateVeyra-v0.1-Setup.exe) from the [release page](https://github.com/fireaideveloper/StateVeyra/releases/tag/v0.1), verify the checksum and run the installer. The installer bundles its Python backend; users do not need Python, Node.js or Rust. WebView2 Runtime is required. The source ZIP is for development and does not contain the installer.
+**The v0.1 Windows installer is available.** Download [SherlockPC-v0.1-Setup.exe](https://github.com/fireaideveloper/StateVeyra/releases/download/v0.1/SherlockPC-v0.1-Setup.exe) from the [release page](https://github.com/fireaideveloper/StateVeyra/releases/tag/v0.1), verify the checksum and run the installer. The installer bundles its Python backend; users do not need Python, Node.js or Rust. WebView2 Runtime is required. The source ZIP is for development and does not contain the installer.
 
 To try the source now, use [Development](#development). This documentation update does not certify native installer, tray or autostart behavior.
 
 Compare the installer hash with the published [SHA256SUMS.txt](https://github.com/fireaideveloper/StateVeyra/releases/download/v0.1/SHA256SUMS.txt) using this PowerShell command from your download folder:
 
 ```powershell
-Get-FileHash .\StateVeyra-v0.1-Setup.exe -Algorithm SHA256
+Get-FileHash .\SherlockPC-v0.1-Setup.exe -Algorithm SHA256
 ```
 
 ## Features
@@ -188,7 +188,7 @@ Build the backend, validate source checks, build Tauri/NSIS and package release 
 BUILD_DESKTOP_WINDOWS.cmd
 ```
 
-After a successful build, `release/` contains `StateVeyra-v0.1-Setup.exe`, `SHA256SUMS.txt` and `RELEASE_NOTES.md`. The standalone native executable is `desktop/src-tauri/target/release/sherlockpc.exe`; distribute the installer so users receive the bundled backend. [Full build guide](docs/desktop.md).
+After a successful build, `release/` contains `SherlockPC-v0.1-Setup.exe`, `SHA256SUMS.txt` and `RELEASE_NOTES.md`. The standalone native executable is `desktop/src-tauri/target/release/sherlockpc.exe`; distribute the installer so users receive the bundled backend. [Full build guide](docs/desktop.md).
 
 ### Source checks
 

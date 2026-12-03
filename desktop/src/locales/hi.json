@@ -181,7 +181,7 @@
   "deviationBelow": "{metric} ऐतिहासिक P10–P90 सीमा से स्वीकार्य अंतर से अधिक नीचे है।",
   "supportedRule": "{metric} ≥ {threshold}% देखा गया। संकेत समर्थित है, पर उसका कारणात्मक संबंध नहीं।",
   "insufficientRule": "सापेक्ष विचलन {metric} ≥ {threshold}% के संकेत नियम को पूरा नहीं करता।",
-  "trayOpen": "SherlockPC खोलें",
+  "trayOpen": "StateVeyra खोलें",
   "trayExit": "बाहर निकलें — संग्रह रोकें",
-  "trayTooltip": "SherlockPC — स्थानीय इतिहास का संग्रह"
+  "trayTooltip": "StateVeyra — स्थानीय इतिहास का संग्रह"
 }

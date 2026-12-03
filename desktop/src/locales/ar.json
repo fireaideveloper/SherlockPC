@@ -112,7 +112,7 @@
   "Raw technical details": "التفاصيل التقنية الأصلية",
   "An operation failed. Check the details and try again.": "فشلت العملية. راجع التفاصيل وحاول مجددًا.",
   "Retry": "إعادة المحاولة",
-  "Tray help": "يستمر الجمع في علبة النظام بعد إغلاق النافذة. اختر «خروج — إيقاف الجمع» لإيقاف SherlockPC.",
+  "Tray help": "يستمر الجمع في علبة النظام بعد إغلاق النافذة. اختر «خروج — إيقاف الجمع» لإيقاف StateVeyra.",
   "Storage help": "تُحفظ كل عينة للنظام والعمليات تلقائيًا في sherlock.db.",
   "case": "فحص #{id}",
   "checked": "تم الفحص في {time} · يبقى التقرير ثابتًا حتى الفحص التالي.",
@@ -181,7 +181,7 @@
   "deviationBelow": "{metric} أدنى من النطاق التاريخي P10–P90 بما يتجاوز هامش السماح.",
   "supportedRule": "لوحظ {metric} ≥ {threshold}%. المؤشر مدعوم، لكن دوره السببي غير مثبت.",
   "insufficientRule": "الانحراف النسبي لا يحقق قاعدة المؤشر {metric} ≥ {threshold}%.",
-  "trayOpen": "فتح SherlockPC",
+  "trayOpen": "فتح StateVeyra",
   "trayExit": "خروج — إيقاف الجمع",
-  "trayTooltip": "SherlockPC — جمع السجل المحلي"
+  "trayTooltip": "StateVeyra — جمع السجل المحلي"
 }
