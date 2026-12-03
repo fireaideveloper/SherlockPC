@@ -1,20 +1,22 @@
-# SherlockPC
+# StateVeyra
 
-![SherlockPC — Observe. Investigate. Understand.](docs/assets/readme-banner.svg)
+> Proposed new brand for SherlockPC. Existing v0.1 binaries, repository URLs, database paths, and developer identifiers remain unchanged until migration is validated.
+
+![StateVeyra — Observe. Investigate. Understand.](docs/assets/readme-banner.svg)
 
 **English** · [Русский](README.ru.md) · [Documentation](docs/README.md) · [Releases](https://github.com/fireaideveloper/SherlockPC/releases) · [Report an issue](https://github.com/fireaideveloper/SherlockPC/issues)
 
 **Observe. Investigate. Understand.**
 
 
-When a PC feels slow, a single utilization number rarely explains what changed. SherlockPC keeps the measurements that make a comparison possible: CPU, RAM, swap and process snapshots, stored locally over time.
+When a PC feels slow, a single utilization number rarely explains what changed. StateVeyra keeps the measurements that make a comparison possible: CPU, RAM, swap and process snapshots, stored locally over time.
 
 Run a bounded investigation to compare the current state with saved history. Follow each finding back to its evidence, inspect the reasoning trace, and see the limits of the conclusion. The desktop uses deterministic checks and works without a cloud LLM.
 
 
-**v0.1 in preparation · Windows x64 · Local processing · 12 interface languages**
+**v0.1 (legacy release) · Windows x64 · Local processing · 12 interface languages**
 
-Public version: [0.1](VERSION). npm, Cargo and Tauri use the technical version `0.1.0`. This page describes the implemented v0.1 desktop. The Windows installer will be built and validated before publication; broader design documents include future plans.
+Public version: [0.1](VERSION). npm, Cargo and Tauri use the technical version `0.1.0`. This page describes the implemented v0.1 desktop. The published v0.1 installer retains the former SherlockPC branding; broader design documents include future plans.
 
 ## Contents
 
@@ -32,7 +34,7 @@ Public version: [0.1](VERSION). npm, Cargo and Tauri use the technical version `
 
 | I want to… | Open |
 |---|---|
-| Install and use SherlockPC | [Releases page — installer forthcoming](https://github.com/fireaideveloper/SherlockPC/releases), then [Using the app](#using-the-app) |
+| Install and use StateVeyra | [Legacy v0.1 installer](https://github.com/fireaideveloper/SherlockPC/releases), then [Using the app](#using-the-app) |
 | Read in Russian | [Русский README](README.ru.md) |
 | See the v0.1 changes | [Release notes](RELEASE_NOTES_v0.1.md) |
 | Run or build the desktop app | [Desktop guide](docs/desktop.md) |
@@ -40,7 +42,7 @@ Public version: [0.1](VERSION). npm, Cargo and Tauri use the technical version `
 | Understand the long-term design | [Architecture](docs/architecture.md) and [Threat model](docs/threat-model.md) — design documents |
 | Explore Python tools | [CLI guide](docs/cli.md) |
 
-**The v0.1 installer is planned for the first public release.** Once published on the [Releases page](https://github.com/fireaideveloper/SherlockPC/releases), download `SherlockPC-v0.1-Setup.exe`, install it and open SherlockPC. The installer bundles its Python backend; users do not need Python, Node.js or Rust. WebView2 Runtime is required. The source ZIP is for development and does not contain the installer.
+**The legacy v0.1 installer is available.** On the [Releases page](https://github.com/fireaideveloper/SherlockPC/releases), download `SherlockPC-v0.1-Setup.exe`, install it and open SherlockPC. The installer bundles its Python backend; users do not need Python, Node.js or Rust. WebView2 Runtime is required. The source ZIP is for development and does not contain the installer.
 
 To try the source now, use [Development](#development). This documentation update does not certify native installer, tray or autostart behavior.
 
@@ -69,7 +71,7 @@ Get-FileHash .\SherlockPC-v0.1-Setup.exe -Algorithm SHA256
 ## Using the app
 
 1. Select a language in the top-right corner and choose a theme in Settings.
-2. Leave SherlockPC running to build a comparison history. Readiness depends on **both sample count and elapsed observation span**. Default requirements are 30 historical samples and a 300-second span; the app shows progress.
+2. Leave StateVeyra running to build a comparison history. Readiness depends on **both sample count and elapsed observation span**. Default requirements are 30 historical samples and a 300-second span; the app shows progress.
 3. Choose **Check CPU** or **Check memory**, or enter a question as a label for the check.
 4. Press **Investigate →**, then open **Investigation** to inspect findings, evidence, trace and limits.
 5. Browse **History** for saved states. Review sign-in autostart in **Settings**. The installed Windows build enables it on first launch; later explicit preferences are preserved.
@@ -231,7 +233,7 @@ When [reporting an issue](https://github.com/fireaideveloper/SherlockPC/issues),
 
 ## Release and contributing
 
-The public version is **0.1**; npm, Cargo and Tauri use **0.1.0**. Read the [release notes](RELEASE_NOTES_v0.1.md), follow the [Windows build guide](docs/desktop.md), and check the [Releases page](https://github.com/fireaideveloper/SherlockPC/releases) for publication. Release/tag availability could not be independently verified during this update; this page does not claim a downloadable installer already exists.
+The public version is **0.1**; npm, Cargo and Tauri use **0.1.0**. Read the [release notes](RELEASE_NOTES_v0.1.md), follow the [Windows build guide](docs/desktop.md), and check the [Releases page](https://github.com/fireaideveloper/SherlockPC/releases) for publication. The published v0.1 installer uses the former SherlockPC name. No StateVeyra installer has been published.
 
 Before publishing, build the installer on Windows x64 and verify installation, offline launch, tray hide/show, continued collection, exit, startup preferences, history clearing and all twelve languages. [Windows CI](.github/workflows/windows-candidate.yml) defines a manually triggered build; a workflow link is not a passing status badge.
 
@@ -243,4 +245,4 @@ For contributions, open an [issue](https://github.com/fireaideveloper/SherlockPC
 
 Third-party font notices are in [licenses](licenses). This source archive contains no root project `LICENSE`; font licenses apply to their respective fonts and do not establish a license for the entire project.
 
-[Back to top](#sherlockpc) · [Русский README](README.ru.md) · [Documentation](docs/README.md)
+[Back to top](#stateveyra) · [Русский README](README.ru.md) · [Documentation](docs/README.md)

@@ -1,4 +1,4 @@
-# SherlockPC documentation
+# StateVeyra documentation
 
 [English README](../README.md) · [Русский README](../README.ru.md) · **Documentation** · [All files](files.md)
 
@@ -23,7 +23,7 @@ All new artwork is original. Illustrations use synthetic values and are not scre
 
 | Asset | Purpose |
 |---|---|
-| [Hero banner](assets/readme-banner.svg) | SherlockPC identity and local observation |
+| [Hero banner](assets/readme-banner.svg) | StateVeyra identity and local observation |
 | [Desktop illustration](assets/desktop-overview.svg) | Source-grounded overview of current views and controls |
 | [Feature series](assets/feature-strip.svg) | Observation, historical comparison and bounded investigation |
 | [Desktop pipeline](assets/desktop-pipeline.svg) | Implemented React / Rust / Python / SQLite data flow |
