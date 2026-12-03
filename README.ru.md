@@ -1,10 +1,24 @@
 # StateVeyra
 
-> Предлагаемое новое название SherlockPC. Существующие файлы v0.1, ссылки, пути базы данных и технические идентификаторы сохраняются до проверки миграции.
+> Ранее SherlockPC. Опубликованный установщик v0.1 сохраняет прежнее имя. Новый установщик StateVeyra пока не опубликован; оформление исходников и релизы обновляются отдельно.
 
-![StateVeyra — наблюдать, проверять, понимать](docs/assets/readme-banner.svg)
+<p align="center">
+  <img src="docs/assets/readme-banner.svg" alt="StateVeyra — локальная диагностика Windows" width="100%">
+</p>
 
-[English](README.md) · **Русский** · [Документация](docs/README.md) · [Релизы](https://github.com/fireaideveloper/SherlockPC/releases) · [Сообщить об ошибке](https://github.com/fireaideveloper/SherlockPC/issues)
+<p align="center">
+  <a href="https://github.com/fireaideveloper/StateVeyra/releases/tag/v0.1"><img src="https://img.shields.io/github/v/release/fireaideveloper/StateVeyra?label=Release&amp;style=flat-square&amp;color=38BDF8" alt="GitHub release"></a>
+  <a href="https://github.com/fireaideveloper/StateVeyra/actions/workflows/quality.yml"><img src="https://github.com/fireaideveloper/StateVeyra/actions/workflows/quality.yml/badge.svg?branch=main" alt="Source quality"></a>
+  <a href="https://github.com/fireaideveloper/StateVeyra/releases/download/v0.1/StateVeyra-v0.1-Setup.exe"><img src="https://img.shields.io/badge/Windows-x64-0078D4?style=flat-square&amp;logo=windows" alt="Windows x64 installer"></a>
+  <img src="https://img.shields.io/badge/Processing-Local-34D399?style=flat-square" alt="Local processing">
+  <img src="https://img.shields.io/badge/UI-12_languages-A78BFA?style=flat-square" alt="12 interface languages">
+  <a href="https://github.com/fireaideveloper/StateVeyra/stargazers"><img src="https://img.shields.io/github/stars/fireaideveloper/StateVeyra?style=flat-square&amp;label=Stars" alt="GitHub stars"></a>
+</p>
+
+<p align="center"><strong>Диагностика Windows с локальной историей и проверяемыми выводами.</strong></p>
+<p align="center"><a href="https://github.com/fireaideveloper/StateVeyra/releases/download/v0.1/StateVeyra-v0.1-Setup.exe"><strong>Скачать установщик v0.1 (SherlockPC)</strong></a> · <a href="https://github.com/fireaideveloper/StateVeyra/releases/tag/v0.1">Релиз v0.1</a> · <a href="https://github.com/fireaideveloper/StateVeyra/releases/download/v0.1/SHA256SUMS.txt">SHA-256</a></p>
+
+[English](README.md) · **Русский** · [Документация](docs/README.md) · [Релизы](https://github.com/fireaideveloper/StateVeyra/releases) · [Сообщить об ошибке](https://github.com/fireaideveloper/StateVeyra/issues)
 
 **Наблюдать. Проверять. Понимать.**
 
@@ -12,9 +26,9 @@
 
 Запустите ограниченную проверку текущего состояния относительно прошлых замеров. Проследите вывод до подтверждающих данных, изучите ход проверки и границы заключения. Desktop использует детерминированные правила и работает без облачной LLM.
 
-**v0.1 (предыдущий бренд) · Windows x64 · Локальная обработка · 12 языков интерфейса**
+**v0.1 доступна · Windows x64 · Локальная обработка · 12 языков интерфейса**
 
-Публичная версия — [0.1](VERSION); техническая версия npm, Cargo и Tauri — `0.1.0`. Эта инструкция описывает реализованный desktop v0.1. Опубликованный установщик v0.1 сохраняет прежнее название SherlockPC; архитектурные документы также содержат будущие планы.
+Публичная версия — [0.1](VERSION); техническая версия npm, Cargo и Tauri — `0.1.0`. Эта инструкция описывает реализованный desktop v0.1. Установщик Windows доступен в опубликованном релизе v0.1; архитектурные документы также содержат будущие планы. Нативное поведение в рамках этого обновления документации повторно не проверялось.
 
 ## Содержание
 
@@ -32,7 +46,7 @@
 
 | Задача | Куда перейти |
 |---|---|
-| Установить приложение | [Установщик v0.1 под прежним названием](https://github.com/fireaideveloper/SherlockPC/releases), затем [инструкция](#как-пользоваться) |
+| Установить приложение | [Скачать установщик](https://github.com/fireaideveloper/StateVeyra/releases/download/v0.1/StateVeyra-v0.1-Setup.exe), затем [инструкция](#как-пользоваться) |
 | Читать на английском | [English README](README.md) |
 | Узнать изменения v0.1 | [Заметки к релизу](RELEASE_NOTES_v0.1.md) |
 | Запустить или собрать исходники | [Desktop guide](docs/desktop.md) |
@@ -40,14 +54,14 @@
 | Изучить дальнейшую архитектуру | [Архитектура](docs/architecture.md) и [модель угроз](docs/threat-model.md) — проектные документы |
 | Использовать Python-инструменты | [CLI guide](docs/cli.md) |
 
-**Установщик v0.1 под прежним названием доступен.** На [странице релизов](https://github.com/fireaideveloper/SherlockPC/releases) скачайте `SherlockPC-v0.1-Setup.exe`, установите и откройте приложение. Backend входит в установщик; пользователю не нужны Python, Node.js и Rust. Требуется WebView2 Runtime. ZIP с исходниками предназначен для разработки и не содержит установщика.
+**Установщик Windows v0.1 доступен.** Скачайте [StateVeyra-v0.1-Setup.exe](https://github.com/fireaideveloper/StateVeyra/releases/download/v0.1/StateVeyra-v0.1-Setup.exe) со [страницы релиза](https://github.com/fireaideveloper/StateVeyra/releases/tag/v0.1), проверьте контрольную сумму и запустите установщик. Backend входит в установщик; пользователю не нужны Python, Node.js и Rust. Требуется WebView2 Runtime. ZIP с исходниками предназначен для разработки и не содержит установщика.
 
 Для запуска исходников сейчас перейдите к [разработке](#разработка). Это обновление документации не подтверждает нативную проверку установщика, трея или автозапуска.
 
-Если в релизе есть `SHA256SUMS.txt`, сравните его значение с результатом PowerShell из папки загрузок:
+Сравните контрольную сумму установщика с опубликованным файлом [SHA256SUMS.txt](https://github.com/fireaideveloper/StateVeyra/releases/download/v0.1/SHA256SUMS.txt) с помощью PowerShell из папки загрузок:
 
 ```powershell
-Get-FileHash .\SherlockPC-v0.1-Setup.exe -Algorithm SHA256
+Get-FileHash .\StateVeyra-v0.1-Setup.exe -Algorithm SHA256
 ```
 
 ## Возможности
@@ -172,7 +186,7 @@ RUN_DESKTOP_DEV.cmd
 BUILD_DESKTOP_WINDOWS.cmd
 ```
 
-После успешной сборки в `release/` находятся `SherlockPC-v0.1-Setup.exe`, `SHA256SUMS.txt` и `RELEASE_NOTES.md`. Native EXE: `desktop/src-tauri/target/release/sherlockpc.exe`. Пользователям распространяйте установщик, включающий backend. [Подробности сборки](docs/desktop.md).
+После успешной сборки в `release/` находятся `StateVeyra-v0.1-Setup.exe`, `SHA256SUMS.txt` и `RELEASE_NOTES.md`. Native EXE: `desktop/src-tauri/target/release/sherlockpc.exe`. Пользователям распространяйте установщик, включающий backend. [Подробности сборки](docs/desktop.md).
 
 ### Проверки исходников
 
@@ -219,7 +233,7 @@ npm run test:ui
 | Ошибка сборки | Проверьте инструменты и полноту исходников; см. [desktop guide](docs/desktop.md) |
 | Где база | «Открыть папку» в «Истории» или «Настройках»; используйте фактический путь |
 
-В [сообщении об ошибке](https://github.com/fireaideveloper/SherlockPC/issues) укажите версию приложения и Windows, язык, шаги воспроизведения и текст ошибки. Уберите личные пути и сведения о процессах из вложений.
+В [сообщении об ошибке](https://github.com/fireaideveloper/StateVeyra/issues) укажите версию приложения и Windows, язык, шаги воспроизведения и текст ошибки. Уберите личные пути и сведения о процессах из вложений.
 
 ## Ограничения
 
@@ -231,15 +245,15 @@ npm run test:ui
 
 ## Релиз и участие
 
-Публичная версия — **0.1**, версия npm, Cargo и Tauri — **0.1.0**. См. [заметки к релизу](RELEASE_NOTES_v0.1.md), [инструкцию сборки Windows](docs/desktop.md) и [страницу релизов](https://github.com/fireaideveloper/SherlockPC/releases). Опубликованный установщик v0.1 использует прежнее название SherlockPC. Установщик StateVeyra ещё не опубликован.
+Публичная версия — **0.1**, версия npm, Cargo и Tauri — **0.1.0**. См. [заметки к релизу](RELEASE_NOTES_v0.1.md), [инструкцию сборки Windows](docs/desktop.md) и [страницу релизов](https://github.com/fireaideveloper/StateVeyra/releases). [Релиз v0.1](https://github.com/fireaideveloper/StateVeyra/releases/tag/v0.1) содержит установщик Windows x64 и файл SHA-256.
 
-Перед публикацией соберите установщик на Windows x64 и проверьте установку, запуск офлайн, скрытие и показ окна, сбор в трее, выход, настройки автозапуска, очистку истории и все двенадцать языков. [Windows CI](.github/workflows/windows-candidate.yml) описывает сборку с ручным запуском; ссылка на workflow не является подтверждением успешной проверки.
+Перед публикацией новой версии соберите установщик на Windows x64 и проверьте установку, запуск офлайн, скрытие и показ окна, сбор в трее, выход, настройки автозапуска, очистку истории и все двенадцать языков. [Windows CI](.github/workflows/windows-candidate.yml) описывает сборку с ручным запуском; бейдж Source quality показывает результат автоматических проверок Python и desktop UI, а не сертификацию установщика.
 
-Для участия откройте [issue](https://github.com/fireaideveloper/SherlockPC/issues) с описанием ошибки или улучшения. Сделайте fork, создайте отдельную ветку, выполните подходящие [проверки исходников](#проверки-исходников) и откройте pull request с шагами воспроизведения или сравнением поведения до и после. Согласуйте документацию с кодом и уберите личную историю из вложений.
+Для участия откройте [issue](https://github.com/fireaideveloper/StateVeyra/issues) с описанием ошибки или улучшения. Сделайте fork, создайте отдельную ветку, выполните подходящие [проверки исходников](#проверки-исходников) и откройте pull request с шагами воспроизведения или сравнением поведения до и после. Согласуйте документацию с кодом и уберите личную историю из вложений.
 
 ## Ссылки и лицензии
 
-[GitHub](https://github.com/fireaideveloper/SherlockPC) · [Релизы](https://github.com/fireaideveloper/SherlockPC/releases) · [Ошибки](https://github.com/fireaideveloper/SherlockPC/issues) · [SherlockBench: Kaggle](https://www.kaggle.com/datasets/fireaideveloper/sherlockbench-windows-workload-telemetry) · [SherlockBench: Hugging Face](https://huggingface.co/datasets/fireaideveloper/SherlockBench)
+[GitHub](https://github.com/fireaideveloper/StateVeyra) · [Релизы](https://github.com/fireaideveloper/StateVeyra/releases) · [Ошибки](https://github.com/fireaideveloper/StateVeyra/issues) · [SherlockBench: Kaggle](https://www.kaggle.com/datasets/fireaideveloper/sherlockbench-windows-workload-telemetry) · [SherlockBench: Hugging Face](https://huggingface.co/datasets/fireaideveloper/SherlockBench)
 
 Лицензии сторонних шрифтов находятся в [licenses](licenses). В исходном архиве нет корневого `LICENSE` проекта: лицензии шрифтов относятся к соответствующим шрифтам, а не ко всему приложению.
 

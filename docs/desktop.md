@@ -1,4 +1,6 @@
-# SherlockPC desktop — v0.1
+# StateVeyra desktop — v0.1
+
+> The released v0.1 installer and existing data directory retain the SherlockPC name for compatibility.
 
 [English README](../README.md) · [Русский README](../README.ru.md) · [Documentation](README.md) · [File index](files.md) · [CLI guide](cli.md)
 
@@ -79,8 +81,8 @@ The [release builder](../BUILD_DESKTOP_WINDOWS.cmd) validates source files and t
 |---|---|
 | Native application | `desktop/src-tauri/target/release/sherlockpc.exe` |
 | Backend before bundling | `desktop/src-tauri/binaries/sherlock-backend-x86_64-pc-windows-msvc.exe` |
-| NSIS build output | `desktop/src-tauri/target/release/bundle/nsis/SherlockPC_0.1.0_x64-setup.exe` |
-| User installer | `release/SherlockPC-v0.1-Setup.exe` |
+| NSIS build output | `desktop/src-tauri/target/release/bundle/nsis/StateVeyra_0.1.0_x64-setup.exe` |
+| User installer | `release/StateVeyra-v0.1-Setup.exe` |
 | Installer checksum | `release/SHA256SUMS.txt` |
 | Published notes copy | `release/RELEASE_NOTES.md` |
 

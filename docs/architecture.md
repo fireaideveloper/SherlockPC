@@ -1,4 +1,4 @@
-# Архитектура SherlockPC
+# Архитектура StateVeyra
 
 [English README](../README.md) · [Русский README](../README.ru.md) · [Documentation](README.md) · [Desktop guide](desktop.md) · [File index](files.md)
 
@@ -8,11 +8,11 @@
 > **Платформа MVP:** Windows  
 > **Принцип:** deterministic capabilities + bounded AI reasoning
 
-![Высокоуровневая архитектура SherlockPC](assets/architecture.svg)
+![Высокоуровневая архитектура StateVeyra](assets/architecture.svg)
 
 ## 1. Цель архитектуры
 
-SherlockPC — локальная evidence-driven система расследований для персонального компьютера. Архитектура специально разделяет сбор фактов, аналитические методы и AI-reasoning, чтобы модель не могла подменять реальные системные данные правдоподобными догадками.
+StateVeyra — локальная evidence-driven система расследований для персонального компьютера. Архитектура специально разделяет сбор фактов, аналитические методы и AI-reasoning, чтобы модель не могла подменять реальные системные данные правдоподобными догадками.
 
 Главное правило:
 
@@ -174,7 +174,7 @@ Verifier должен уметь автоматически проверять, 
 
 ## 6. State Diff
 
-`State Diff` — фундаментальный primitive диагностической части SherlockPC.
+`State Diff` — фундаментальный primitive диагностической части StateVeyra.
 
 ```text
 State A
